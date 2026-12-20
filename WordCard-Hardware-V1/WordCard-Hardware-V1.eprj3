@@ -1,0 +1,96 @@
+{
+  "name": "WordCard-Hardware-V1",
+  "owner_uuid": "7ff198e47ba04edfaab9548767fc6480",
+  "creator_uuid": "7ff198e47ba04edfaab9548767fc6480",
+  "created_at": "2026-12-20 21:53:04",
+  "updated_at": "2026-12-20 21:53:04",
+  "modifier_uuid": "7ff198e47ba04edfaab9548767fc6480",
+  "content": "Formal WordCard PCB: nRF52832 + EPD + SPI flash + buttons + Li-ion charger + battery measurement",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "999cf32ac831d57b",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "3d074cbaa3cf5a8d": {
+        "uuid": "3d074cbaa3cf5a8d",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "a949c1669310c9d5": {
+        "uuid": "a949c1669310c9d5",
+        "name": "Schematic1",
+        "board": "3d074cbaa3cf5a8d",
+        "source": "",
+        "version": "1797782382807",
+        "updateTime": 1797782382807
+      }
+    },
+    "sheets": {
+      "96d5a0b326de46b4": {
+        "uuid": "96d5a0b326de46b4",
+        "title": "P1",
+        "schematic_uuid": "a949c1669310c9d5",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797782382807",
+        "updateTime": 1797782382807
+      }
+    },
+    "pcbs": {
+      "bb35a17e70542d24": {
+        "uuid": "bb35a17e70542d24",
+        "title": "PCB1",
+        "board": "3d074cbaa3cf5a8d",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797775486402",
+        "updateTime": 1797775486402
+      }
+    },
+    "panels": {
+      "d4acd1211c4a90c6": {
+        "uuid": "d4acd1211c4a90c6",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "7ff198e47ba04edfaab9548767fc6480"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "999cf32ac831d57b",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
