@@ -105,9 +105,10 @@ J_BAT (单节 3.7V/4.2V 锂电) ──► 电池保护 DW01A + FS8205A ───
 - 关键网络已逐网核对：电源、GND、电池保护、充电、SPI Flash、EPD、按键、SWD、串口、电池 ADC、RF
 - 充电网络核对：`VBUS→U3 Pin4(VCC)`、`U3 Pin3(BAT)→BATP`、`U3 Pin2(GND)→GND`、`U3 Pin5(PROG)→R5 10kΩ→GND`；Pin1 CHRG 悬空
 - 未使用引脚已标记 No Connect：U1 未用 GPIO/NC、U3 CHRG、U5 NC、ANT1 第二脚、USB D+/D-/SBU 等
-- 原理图按功能分为 10 个分区并添加标题：USB-C 5V 输入、TP4054 充电、电池保护、nRF52832 核心、RF 匹配与天线、SPI Flash、3.3V LDO 与电池 ADC、EPD 接口、用户按键、SWD/UART 调试
+- 原理图按功能分为 10 个模块分区，每个模块均用蓝色矩形边框分隔，并各自只有一个唯一标题：USB-C 5V 输入、TP4054 充电、电池保护、nRF52832 核心、RF 匹配与天线、SPI Flash、3.3V LDO 与电池 ADC、EPD 接口、用户按键、SWD/UART 调试
+- 已清理重复创建的标题文本（现为 10 个标题文本，无重叠）并调整模块内器件位置，确保内容均位于各自矩形边框内
 - 原理图网络名采用短名称（`BATP/BATN/VADC/PROG/SWIO/SWCLK/FSD/FMOSI/...`），并加长引出线、拉开网络名与管脚号/元件位号的间距
-- 原理图 DRC：**0 error**；仅有 126 条 `NETOBJECTONGRID` 网格对齐 warning（不影响网表正确性）
+- 原理图 DRC：**0 error**；仅有 166 条 `NETOBJECTONGRID` 网格对齐 warning（不影响网表正确性）
 - 已导出 BOM CSV 与 Protel 2 网表用于核对
 
 ## 6. 关键器件 BOM 摘要
