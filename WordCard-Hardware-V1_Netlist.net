@@ -2165,294 +2165,6 @@ L0402_L1.0-W0.5-H0.5_BEAD
 ]
 [
 DESIGNATOR
-L4
-FOOTPRINT
-L0402
-PARTTYPE
-LQG15HS2N7S02D
-DESCRIPTION
-电感值:2.7nH;精度:-;额定电流:800mA;饱和电流(Isat):-;直流电阻(DCR):150mΩ;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-LQG15HS2N7S02D
-PCB Layer
-Default
-Symbol
-LQG15HS2N7S02D
-Designator
-L4
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-muRata(村田)
-Manufacturer Part
-LQG15HS2N7S02D
-Supplier
-LCSC
-Supplier Part
-C77108
-LCSC Part Name
-±0.3nH 2.7nH
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/LQG15HS2N7S02D/78235.html
-Value
-2.7nH
-Tolerance
--
-Current Rating
-800mA
-Current - Saturation (Isat)
--
-DC Resistance(DCR)
-150mΩ
-Q @ Frequency
-8@100MHz
-Frequency - Self Resonant
-6GHz
-Type
-叠层电感
-Description
-电感值:2.7nH;精度:-;额定电流:800mA;饱和电流(Isat):-;直流电阻(DCR):150mΩ;
-Unique ID
-gge45
-Name
-2.7nH
-3D Model Title
-L0402_L1.0-W0.5-H0.5_BEAD
-
-*
-]
-[
-DESIGNATOR
-C11
-FOOTPRINT
-C0402
-PARTTYPE
-0402CG1R0B500NT
-DESCRIPTION
-容值:1pF;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402CG1R0B500NT
-PCB Layer
-Default
-Symbol
-0402CG1R0B500NT
-Designator
-C11
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-FH(风华)
-Manufacturer Part
-0402CG1R0B500NT
-Supplier
-LCSC
-Supplier Part
-C285028
-LCSC Part Name
-±0.1pF 1pF 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402CG1R0B500NT/270453.html
-Value
-1pF
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:1pF;额定电压:50V;温度系数:C0G;
-Unique ID
-gge41
-Name
-1pF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-L5
-FOOTPRINT
-L0402
-PARTTYPE
-LQG15HS3N9S02D
-DESCRIPTION
-电感值:3.9nH;精度:-;额定电流:750mA;饱和电流(Isat):-;直流电阻(DCR):140mΩ;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-LQG15HS3N9S02D
-PCB Layer
-Default
-Symbol
-LQG15HS3N9S02D
-Designator
-L5
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-muRata(村田)
-Manufacturer Part
-LQG15HS3N9S02D
-Supplier
-LCSC
-Supplier Part
-C77109
-LCSC Part Name
-3.9nH
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://atta.szlcsc.com/upload/public/pdf/source/20180612/C185484_14F678484DDF036353DC67B6265A9221.pdf
-Value
-3.9nH
-Tolerance
--
-Rated Current
-750mA
-Saturation Current (Isat)
--
-DC Resistance (DCR)
-140mΩ
-Q @ Freq
-8@100MHz
-Frequency - Self Resonant
-6GHz
-Ratings
--
-Description
-电感值:3.9nH;精度:-;额定电流:750mA;饱和电流(Isat):-;直流电阻(DCR):140mΩ;
-Unique ID
-gge46
-Name
-3.9nH
-3D Model Title
-L0402_L1.0-W0.5-H0.5_BEAD
-
-*
-]
-[
-DESIGNATOR
-ANT1
-FOOTPRINT
-ANT-SMD_L3.2-W1.6
-PARTTYPE
-2450AT18A100E
-DESCRIPTION
-天线类型:贴片天线;中心频率:2.4GHz;带宽:100MHz;增益:0.5dBi;增益:0.5dBi;功率:2W;驻波比:1.386；1.219;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-2450AT18A100E
-PCB Layer
-Default
-Symbol
-2450AT18A100E
-Designator
-ANT1
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-JOHANSON(约翰逊)
-Manufacturer Part
-2450AT18A100E
-Supplier
-LCSC
-Supplier Part
-C89334
-LCSC Part Name
-2.4G天线 停产
-Supplier Footprint
-1206
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/2450AT18A100E/90514.html
-Antenna Type
-贴片天线
-Frequency(Center/Band)
-2.4GHz
-Bandwidth
-100MHz
-Peak Gain
-0.5dBi
-Impedance
-50Ω
-Power
-2W
-VSWR
-1.386；1.219
-Operating Temperature
--40℃~+125℃
-Connector Type
-SMA
-Diameter (φD)
--
-Length
-3.2mm
-Width
-1.6mm
-Height
-1.3mm
-Description
-天线类型:贴片天线;中心频率:2.4GHz;带宽:100MHz;增益:0.5dBi;增益:0.5dBi;功率:2W;驻波比:1.386；1.219;
-Unique ID
-gge8
-Name
-2450AT18A100E
-3D Model Title
-ANT-SMD_L3.2-W1.6-H1.3
-
-*
-]
-[
-DESIGNATOR
 U2
 FOOTPRINT
 SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL
@@ -3901,6 +3613,68 @@ R0402_L1.0-W0.5-H0.4
 
 *
 ]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0402
+PARTTYPE
+0402CG1R2B500NT
+DESCRIPTION
+容值:1.2pF;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Unique ID
+gge59
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0402CG1R2B500NT
+PCB Layer
+Default
+Symbol
+0402CG1R2B500NT
+Designator
+C11
+LCSC Part Name
+±0.1pF 1.2pF 50V
+Supplier Part
+C575437
+Manufacturer
+FH(风华)
+Manufacturer Part
+0402CG1R2B500NT
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/0402CG1R2B500NT/602002.html
+Supplier
+LCSC
+3D Model Title
+C0402_L1.0-W0.5-H0.5
+Value
+1.2pF
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+1.2pF
+Description
+容值:1.2pF;额定电压:50V;温度系数:C0G;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
 (
 GND 
 J_USB-A1B12 TYPE-C-31-M-12-GND Passive 
@@ -3935,7 +3709,6 @@ X1-2 X322532MOB4SI-GND Passive
 C8-2 CL05C220JB5NNNC-2 Passive 
 C9-2 CL05C220JB5NNNC-2 Passive 
 C10-2 V0R8C0402COG500NBT-2 Passive 
-C11-2 0402CG1R0B500NT-2 Passive 
 U2-4 W25Q16JVSSIQ-GND Passive 
 C12-2 CL05B104KO5NNNC-2 Passive 
 U4-1 XC6206P332MR-VSS Passive 
@@ -3955,6 +3728,7 @@ C15-2 CL05B104KO5NNNC-2 Passive
 C16-2 CL05B104KO5NNNC-2 Passive 
 J_SWD-4 PZ254V-11-05P-4 Passive 
 J_UART-3 PZ254V-11-03P-3 Passive 
+C11-2 0402CG1R2B500NT-2 Passive 
 )
 (
 VBUS 
@@ -4190,18 +3964,7 @@ L1-2 MLZ2012N100LT000-2 Passive
 L2-1 LQW15AN15NJ00D-1 Passive 
 )
 (
-RFF 
+ANT 
 L3-2 LQG15HS3N9S02D-2 Passive 
-L4-1 LQG15HS2N7S02D-1 Passive 
-)
-(
-ANTM 
-L4-2 LQG15HS2N7S02D-2 Passive 
-C11-1 0402CG1R0B500NT-1 Passive 
-L5-1 LQG15HS3N9S02D-1 Passive 
-)
-(
-ANTF 
-L5-2 LQG15HS3N9S02D-2 Passive 
-ANT1-1 2450AT18A100E-ANT Passive 
+C11-1 0402CG1R2B500NT-1 Passive 
 )
