@@ -3675,6 +3675,198 @@ Channel ID
 
 *
 ]
+[
+DESIGNATOR
+X2
+FOOTPRINT
+CRYSTAL-SMD_L3.2-W1.5-1
+PARTTYPE
+FC-135 32.7680KA-A3
+DESCRIPTION
+频率:32.768kHz;外接负载电容:12.5pF;
+Component Kind
+Standard
+Unique ID
+gge60
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+FC-135 32.7680KA-A3
+PCB Layer
+Default
+Symbol
+FC-135 32.7680KA-A3
+Designator
+X2
+LCSC Part Name
+32.768kHz ±20ppm 12.5pF
+Supplier Part
+C2650472
+Manufacturer
+
+Manufacturer Part
+FC-135 32.7680KA-A3
+Supplier Footprint
+SMD3215-2P
+JLCPCB Part Class
+Extended Part
+Datasheet
+
+Supplier
+LCSC
+3D Model Title
+CRYSTAL-SMD_L3.2-W1.5-1
+Value
+32.768kHz
+External load capacitor
+12.5pF
+Equivalent Series Resistance (ESR)
+70kΩ
+Operating Temperature
+-40℃~+85℃
+Name
+32.768kHz
+Description
+频率:32.768kHz;外接负载电容:12.5pF;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C27
+FOOTPRINT
+C0402
+PARTTYPE
+CL05C120JB5NNNC
+DESCRIPTION
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Unique ID
+gge61
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL05C120JB5NNNC
+PCB Layer
+Default
+Symbol
+CL05C120JB5NNNC
+Designator
+C27
+LCSC Part Name
+12pF ±5% 50V
+Supplier Part
+C26406
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL05C120JB5NNNC
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL05C120JB5NNNC/27150.html
+Supplier
+LCSC
+3D Model Title
+C0402_L1.0-W0.5-H0.5
+Value
+12pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+12pF
+Description
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C28
+FOOTPRINT
+C0402
+PARTTYPE
+CL05C120JB5NNNC
+DESCRIPTION
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Unique ID
+gge62
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL05C120JB5NNNC
+PCB Layer
+Default
+Symbol
+CL05C120JB5NNNC
+Designator
+C28
+LCSC Part Name
+12pF ±5% 50V
+Supplier Part
+C26406
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL05C120JB5NNNC
+Supplier Footprint
+0402
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL05C120JB5NNNC/27150.html
+Supplier
+LCSC
+3D Model Title
+C0402_L1.0-W0.5-H0.5
+Value
+12pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+12pF
+Description
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
 (
 GND 
 J_USB-A1B12 TYPE-C-31-M-12-GND Passive 
@@ -3729,6 +3921,8 @@ C16-2 CL05B104KO5NNNC-2 Passive
 J_SWD-4 PZ254V-11-05P-4 Passive 
 J_UART-3 PZ254V-11-03P-3 Passive 
 C11-2 0402CG1R2B500NT-2 Passive 
+C27-2 CL05C120JB5NNNC-2 Input   
+C28-2 CL05C120JB5NNNC-2 Input   
 )
 (
 VBUS 
@@ -3802,6 +3996,18 @@ U6-5 FS8205A-D1/D2 Passive
 DEC1 
 U1-1 NRF52832-QFAA-R-DEC1 Passive 
 C1-1 CL05B104KO5NNNC-1 Passive 
+)
+(
+XL1 
+U1-2 NRF52832-QFAA-R-P0.00/XL1 Passive 
+X2-1 FC-135 32.7680KA-A3-1 Passive 
+C27-1 CL05C120JB5NNNC-1 Input   
+)
+(
+XL2 
+U1-3 NRF52832-QFAA-R-P0.01/XL2 Passive 
+X2-2 FC-135 32.7680KA-A3-2 Passive 
+C28-1 CL05C120JB5NNNC-1 Input   
 )
 (
 FMOSI 
