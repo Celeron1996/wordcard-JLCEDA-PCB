@@ -32,16 +32,19 @@
     - 天线侧匹配：`ANT` 节点经 C11 1.2 pF 并联到地后接 PCB 板载天线铜箔；原理图中用 `PCB ANTENNA` 折线图形标示天馈位置
   - SWD 调试接口 J_SWD（1x5 2.54 mm）：`3V3 / SWIO / SWCLK / GND / NRST`，R1 100 kΩ 上拉 NRST
   - 调试串口 J_UART（1x3 2.54 mm）：`UTX / URX / GND`，对应原固件 P0.06/P0.08
-- **U2 W25Q16JVSSIQ**（2 MB SPI Flash，SOIC-8）
+- **U2 W25Q128JVSIQ**（16 MB / 128 Mbit SPI Flash，SOIC-8，LCSC `C97521`）
   - SPI0：SCK=`P0.03`、MOSI=`P0.02`、MISO=`P0.28`、CS=`P0.29`
   - WP#/HOLD# 直接接 3V3（标准 SPI 模式），R2 10 kΩ 上拉 CS，C12 100 nF 去耦
   - 原固件的 SD_CS（P0.12）不再使用，悬空
 - **两个按键**（TS-1187A-B-E-B 5.1×5.1 mm 贴片轻触开关）
   - SW1 右键：`P0.13`（低有效，内部上拉，并联 C15 100 nF 去抖）
   - SW2 左键：`P0.14`（低有效，内部上拉，并联 C16 100 nF 去抖）
-- **EPD 墨水屏接口 J_EPD**（1x8 2.54 mm，保持原模块引脚顺序）
-  - 1 GND / 2 3V3 / 3 SCL(P0.26) / 4 SDA(P0.27) / 5 RES#(P0.23) / 6 DC(P0.24) / 7 CS#(P0.25) / 8 BUSY(P0.22)
-  - C13 100 nF + C14 4.7 µF 去耦
+- **EPD 1.54 寸 24-pin 裸屏接口 + 升压电路（独立图页 `EPD`，按规格书 ZJYE154S08W0G11 第 28 页实现）**
+  - 主板不再使用带转接板的 8-pin 墨水屏模块，改为 24-pin 0.5 mm FPC 连接器 `J_EPD`（`AFC01-S24FCA-00`，LCSC `C262669`）
+  - 升压电路：`L4 47µH` 升压电感、`Q1 SI1304BDL` N-MOS 开关管（由面板 `GDR` 驱动）、`D1/D2/D3 MBR0530` 肖特基二极管、`C30 4.7µF/25V` 飞跨电容、`C32 1µF/25V` 输入去耦
+  - 电流检测/栅极下拉：`R12 1MΩ`（GDR→GND）、`R13 2.2Ω`（RESE→GND）；`R11 4.7kΩ` 将 `BS1` 下拉到 GND，固定为 4-wire SPI（规格书中的 4.7K/4.7K 分压改为单下拉，避免 BS1 处于中间电平）
+  - 面板去耦（均为 1µF/25V）：`C29`(VSH2)、`C31`(VDDIO/VCI)、`C33`(VDD)、`C34`(VSH1)、`C35`(PREVGH/VGH)、`C36`(VSL)、`C37`(PREVGL/VGL)、`C38`(VCOM)
+  - 24-pin 信号：2 GDR / 3 RESE / 5 VSH2 / 6 TSCL(GND) / 7 TSDA(GND) / 8 BS1 / 9 BUSY(P0.22) / 10 RES#(P0.23) / 11 DC(P0.24) / 12 CS#(P0.25) / 13 SCL(P0.26) / 14 SDA(P0.27) / 15 VDDIO(3V3) / 16 VCI(3V3) / 17 VSS(GND) / 18 VDD / 20 VSH1 / 21 VGH(PREVGH) / 22 VSL / 23 VGL(PREVGL) / 24 VCOM；1/4/19 悬空
 
 ### 新增（电源与电池管理）
 
@@ -75,7 +78,7 @@
 | 功能 | nRF52832 引脚 | 说明 |
 |---|---|---|
 | SPI Flash SCK / MOSI / MISO / CS | P0.03 / P0.02 / P0.28 / P0.29 | 对应 `wc_flash.c` |
-| EPD SCL / SDA / RES / DC / CS / BUSY | P0.26 / P0.27 / P0.23 / P0.24 / P0.25 / P0.22 | 对应 `epd_mono.c` |
+| EPD SCL / SDA / RES / DC / CS / BUSY | P0.26 / P0.27 / P0.23 / P0.24 / P0.25 / P0.22 | 对应 `epd_mono.c`；接 24-pin 裸屏 J_EPD pin13/14/10/11/12/9 |
 | 右键 SW1 / 左键 SW2 | P0.13 / P0.14 | 低有效，内部上拉 |
 | 电池电压 ADC | P0.04 / AIN2 | `VADC`，1/2 分压 |
 | 调试串口 TX / RX | P0.06 / P0.08 | 1 Mbaud 日志 |
@@ -95,24 +98,26 @@ USB-C VBUS (5V) ──► TP4054-42-SOT25R (RPROG=10k, 100mA 充电) ──► B
 J_BAT (单节 3.7V/4.2V 锂电) ──► 电池保护 DW01A + FS8205A ──────────┤
                                                                    ├──► XC6206P332MR (3.3V/300mA) ──► 3V3
                                                                    │        ├─ nRF52832
-                                                                   │        ├─ W25Q16 Flash
-                                                                   │        └─ EPD 模块
+                                                                   │        ├─ W25Q128 Flash
+                                                                   │        └─ EPD 裸屏（24-pin + 升压电路）
                                                                    └──► R9/R10 1M/1M 分压 ──► VADC (P0.04/AIN2)
 ```
 
 ## 5. 原理图检查结果
 
-- 元件总数：55（已移除原 BQ25101 方案中的 TS 电阻 R6、贴片天线方案 ANT1/L4/L5，并补回 32.768 kHz 低速晶振电路 X2/C27/C28；全部器件设置唯一位号、加入 BOM、转 PCB）
-- 网络数：42，导线段 181；所有网络均至少有 2 个连接点
+- 工程现包含 2 个原理图图页：`P1`（主电路，52 个元件）和 `EPD`（24-pin 裸屏接口 + 升压电路，19 个元件），共 **71 个元件**（全部器件设置唯一位号并加入 BOM）
+- 网络数：54，导线段 229（P1 169 + EPD 60）；所有网络均至少有 2 个连接点
+- SPI Flash 已更新为 `W25Q128JVSIQ`（16 MB），引脚与 W25Q16 SOIC-8 兼容
+- EPD 升压与 24-pin 网络核对：`SW`（L4-2、Q1-3、D3-1、C30-1）；`EPX`（D1-1、D2-2、C30-2）；`GDR`（Q1-1、R12-1、J_EPD-2）；`RESE`（Q1-2、R13-1、J_EPD-3）；`PREVGH`（D3-2、C35-1、J_EPD-21）；`PREVGL`（D2-1、C37-1、J_EPD-23）；面板信号经同名网络 `EBUSY/ERST/EDC/ECS/ESCL/ESDA` 跨页连接到 U1
 - 关键网络已逐网核对：电源、GND、电池保护、充电、SPI Flash、EPD、按键、SWD、串口、电池 ADC、RF
 - 充电网络核对：`VBUS→U3 Pin4(VCC)`、`U3 Pin3(BAT)→BATP`、`U3 Pin2(GND)→GND`、`U3 Pin5(PROG)→R5 10kΩ→GND`；Pin1 CHRG 悬空
 - 未使用引脚已标记 No Connect：U1 其余未用 GPIO/NC、U3 CHRG、U5 NC、USB D+/D-/SBU 等
 - 低速晶振网络核对：`XL1`：U1 pin2(P0.00/XL1)、X2 pin1、C27；`XL2`：U1 pin3(P0.01/XL2)、X2 pin2、C28；C27/C28 另一端接 GND
 - 原理图按功能分为 10 个模块分区，每个模块均用蓝色矩形边框分隔，并各自只有一个唯一标题：USB-C 5V 输入、TP4054 充电、电池保护、nRF52832 核心、RF 匹配与天线、SPI Flash、3.3V LDO 与电池 ADC、EPD 接口、用户按键、SWD/UART 调试
-- 已清理重复创建的标题文本（10 个模块标题 + 1 个 `PCB ANTENNA` 标注文本，无重叠）并调整模块内器件位置，确保内容均位于各自矩形边框内
+- 已清理重复创建的标题文本（P1：10 个模块标题 + `PCB ANTENNA` + EPD 翻页说明，共 12 个文本；EPD 页：1 个模块标题；无重叠）并调整器件位置，确保内容均位于各自矩形边框内
 - 原理图网络名采用短名称（`BATP/BATN/VADC/PROG/SWIO/SWCLK/FSD/FMOSI/...`），并加长引出线、拉开网络名与管脚号/元件位号的间距
 - RF 网络核对：`U1 pin30(ANT)→ANTP`，`C10(0.8pF)` 并联到地，`L3(3.9nH)` 串联至 `ANT`，`C11(1.2pF)` 在 `ANT` 节点并联到地；天线为 PCB 铜箔走线
-- 原理图 DRC：**0 error**；仅有 163 条 `NETOBJECTONGRID` 网格对齐 warning（不影响网表正确性）
+- 原理图 DRC：**0 error**；仅有 184 条 `NETOBJECTONGRID` 网格对齐 warning（不影响网表正确性）
 - 已导出 BOM CSV 与 Protel 2 网表用于核对
 
 ## 6. 关键器件 BOM 摘要
@@ -120,7 +125,7 @@ J_BAT (单节 3.7V/4.2V 锂电) ──► 电池保护 DW01A + FS8205A ───
 | 位号 | 型号 | 数量 | LCSC 编号 | 用途 |
 |---|---|---|---|---|
 | U1 | NRF52832-QFAA-R | 1 | C77540 | 主控 BLE SoC |
-| U2 | W25Q16JVSSIQ | 1 | C82317 | 2 MB SPI Flash |
+| U2 | W25Q128JVSIQ | 1 | C97521 | 16 MB SPI Flash（SOIC-8） |
 | U3 | TP4054-42-SOT25R | 1 | C32574 | 4.2 V 锂电池线性充电管理（SOT-23-5，RPROG=10 kΩ 设定 100 mA） |
 | U4 | XC6206P332MR | 1 | C2897477 | 3.3 V/300 mA LDO |
 | U5 | DW01A | 1 | C2927799 | 锂电池保护控制 |
@@ -129,7 +134,15 @@ J_BAT (单节 3.7V/4.2V 锂电) ──► 电池保护 DW01A + FS8205A ───
 | SW1/SW2 | TS-1187A-B-E-B | 2 | C2885180 | 左/右键轻触开关 |
 | J_USB | TYPE-C-31-M-12 | 1 | C165948 | USB Type-C 16P 供电口 |
 | J_BAT | B2B-PH-K-S | 1 | C20504437 | JST PH 2.0 2P 电池座 |
-| J_EPD | PZ254V-11-08P | 1 | C492407 | EPD 1x8 2.54 mm 接口 |
+| J_EPD | AFC01-S24FCA-00 | 1 | C262669 | EPD 裸屏 24-pin 0.5 mm FPC 连接器（下接翻盖） |
+| L4 | CKCW0805H-47uH/K | 1 | C19188767 | EPD 升压 47 µH 电感（0805，160 mA） |
+| Q1 | SI1304BDL | 1 | C7419947 | EPD 升压 N-MOS 开关管（SOT-323，30 V/800 mA） |
+| D1/D2/D3 | MBR0530 | 3 | C2983233 | EPD 升压/电荷泵肖特基二极管（30 V/500 mA） |
+| R11 | 0402WGF4701TCE | 1 | C25900 | BS1 4.7 kΩ 下拉（4-wire SPI） |
+| R12 | 0402WGF1004TCE | 1 | C26083 | GDR 1 MΩ 下拉 |
+| R13 | WR04W2R20FTL | 1 | C170284 | RESE 2.2 Ω 电流检测电阻 |
+| C29/C31~C38 | CL05A105KA5NQNC | 9 | C52923 | EPD 面板各高压/逻辑节点 1 µF/25V 去耦（含 C32 输入去耦） |
+| C30 | CC0603KRX5R8BB475 | 1 | C326580 | EPD 升压飞跨电容 4.7 µF/25V（0603） |
 | J_SWD | PZ254V-11-05P | 1 | C492404 | SWD 调试接口 |
 | J_UART | PZ254V-11-03P | 1 | C2937625 | 调试串口 |
 | L1 | MLZ2012N100LT000 | 1 | C88182 | 10 µH DC/DC 电感 |
@@ -147,13 +160,15 @@ J_BAT (单节 3.7V/4.2V 锂电) ──► 电池保护 DW01A + FS8205A ───
 
 1. **PCB 板载天线**：按开发板核心板 `核心52.pdf` 的 PCB 天线走线形式布置，天线铜箔放在板边并保留足够净空区（顶层/底层/内层避免铺铜和走线），匹配网络与馈线按 50 Ω 控制；实际打样后根据网络分析仪测试结果微调 C10/L3/C11 数值（可在 Ant 节点预留并联调试焊盘）。
 2. **射频走线**：U1 ANT（pin30）→ C10/L3 → C11 → PCB 天线馈点走线尽量短且远离数字信号，按 50 Ω 共面波导设计；C10、C11 地回流就近接 U1 的 VSS（pin31）及主地过孔。
-3. **去耦与晶振**：C1~C7、C8/C9、C10/L3/C11 应紧靠 U1 对应引脚；晶振 X1 与负载电容下方及周围避免噪声走线，必要时包地。若贴装 32.768 kHz 晶振 X2/C27/C28，需远离 `P0.02/P0.03` 的 SPI 走线并做包地，避免 W25Q16 SPI 操作干扰低频时钟（当前固件默认使用内部 LFRC，可不上件）。
+3. **去耦与晶振**：C1~C7、C8/C9、C10/L3/C11 应紧靠 U1 对应引脚；晶振 X1 与负载电容下方及周围避免噪声走线，必要时包地。若贴装 32.768 kHz 晶振 X2/C27/C28，需远离 `P0.02/P0.03` 的 SPI 走线并做包地，避免 W25Q128 SPI 操作干扰低频时钟（当前固件默认使用内部 LFRC，可不上件）。
 4. **电池与充电电流路径**：BATP、BATN、GND、VBUS 走线需满足 100 mA 以上电流并加粗；DW01A+FS8205A 的电池负极回路（BATN→S1/D→S2→GND）需短而宽，CS 采样线从 S2 附近单独引出到 R8。
 5. **电池保护接地**：注意 DW01A 的 GND 是 `BATN`，不是系统 GND；不要把两者直接短接，否则保护失效。
 6. **电池 ADC**：R9/R10/C26 靠近 U1 P0.04 放置，分压节点走线短且远离 RF/DC-DC 开关节点。
-7. **机械/接口**：USB-C 开口朝向板边并固定；SW1/SW2 放在板边便于按键操作；J_EPD、J_BAT、J_SWD/J_UART 位置需结合外壳确认。
+7. **EPD 升压与 24-pin FPC**：`L4 47µH`、`Q1`、`D1~D3`、`C30` 构成升压/负压电荷泵，功率回路（`3V3→L4→SW→Q1→R13→GND`、`C30`、`D3→PREVGH`、`D2→PREVGL`）需短粗；`PREVGH/PREVGL` 为高压节点，注意间距/防短路；`C29~C38` 紧靠 J_EPD 对应引脚；FPC 连接器 `J_EPD` 为下接翻盖式，PCB 封装需确认裸屏 FPC 接触面方向与 0.5 mm 24-pin 线序。
+8. **机械/接口**：USB-C 开口朝向板边并固定；SW1/SW2 放在板边便于按键操作；J_EPD（24-pin FPC）、J_BAT、J_SWD/J_UART 位置需结合外壳确认。
 
 ## 8. 说明
 
-- 当前没有生成 Gerber、坐标文件或 PCB 制造文件；`WordCard-Hardware-V1` 工程中的 PCB 仅保留原理图导入的器件草稿，未进行正式布局布线。
+- 当前没有生成 Gerber、坐标文件或 PCB 制造文件；`WordCard-Hardware-V1` 工程中的 PCB 仅保留早期原理图导入的器件草稿，尚未同步新增的 EPD 页元件，也未进行正式布局布线。
+- 原理图导出为 2 页：`WordCard-Hardware-V1_Schematic.pdf`（P1 + EPD 合并 PDF）、`WordCard-Hardware-V1_Schematic.png`（P1）、`WordCard-Hardware-V1_Schematic_EPD.png`（EPD 页）。
 - 电池请使用单节 3.7 V 标称、4.2 V 充电截止的锂离子/锂聚合物电池；虽然板载 DW01A+FS8205A 保护电路，仍建议使用带保护板的成品电池并确认极性。
