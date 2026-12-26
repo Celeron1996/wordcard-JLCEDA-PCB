@@ -1,84 +1,6 @@
 PROTEL NETLIST 2.0
 [
 DESIGNATOR
-J_USB
-FOOTPRINT
-USB-C_SMD-TYPE-C-31-M-12_1
-PARTTYPE
-TYPE-C-31-M-12
-DESCRIPTION
-连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-TYPE-C-31-M-12
-PCB Layer
-Default
-Symbol
-TYPE-C-31-M-12
-Designator
-J_USB
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-韩国韩荣
-Manufacturer Part
-TYPE-C-31-M-12
-Supplier
-LCSC
-Supplier Part
-C165948
-LCSC Part Name
-Type-C 母 卧贴
-Supplier Footprint
-SMD
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html
-Connector Type
-Type-C
-Protocol Standard
--
-Gender
-母
-Mounting Type
-卧贴
-Number of Contacts
-16P
-Number of Ports
-1
-Current Rating-Power
-5A
-Voltage Rating
-20V
-Connect-Disconnect Life
-1万次
-Length
-7.35mm
-Operating Temperature
--30℃~+80℃
-Description
-连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;
-Unique ID
-gge14
-Name
-TYPE-C-31-M-12
-3D Model Title
-USB-C_SMD-TYPE-C-31-M-12_1
-
-*
-]
-[
-DESIGNATOR
 C17
 FOOTPRINT
 C0603
@@ -2301,146 +2223,6 @@ Channel ID
 ]
 [
 DESIGNATOR
-R3
-FOOTPRINT
-R0603
-PARTTYPE
-0603WAF5101T5E
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0603WAF5101T5E
-PCB Layer
-Default
-Symbol
-0603WAF5101T5E
-Designator
-R3
-LCSC Part Name
-厚膜电阻 5.1kΩ ±1%
-Supplier Part
-C23186
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0603WAF5101T5E
-Supplier Footprint
-0603
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html
-Supplier
-LCSC
-3D Model Title
-R0603
-Type
-厚膜电阻
-Value
-5.1kΩ
-Tolerance
-±1%
-Power(Watts)
-100mW
-Voltage-Supply(Max)
-75V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Name
-5.1kΩ
-Description
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
-Unique ID
-gge95
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-R4
-FOOTPRINT
-R0603
-PARTTYPE
-0603WAF5101T5E
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0603WAF5101T5E
-PCB Layer
-Default
-Symbol
-0603WAF5101T5E
-Designator
-R4
-LCSC Part Name
-厚膜电阻 5.1kΩ ±1%
-Supplier Part
-C23186
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0603WAF5101T5E
-Supplier Footprint
-0603
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html
-Supplier
-LCSC
-3D Model Title
-R0603
-Type
-厚膜电阻
-Value
-5.1kΩ
-Tolerance
-±1%
-Power(Watts)
-100mW
-Voltage-Supply(Max)
-75V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Name
-5.1kΩ
-Description
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
-Unique ID
-gge96
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
 R5
 FOOTPRINT
 R0603
@@ -3646,6 +3428,86 @@ Description
 容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
 Unique ID
 gge114
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+J_USB
+FOOTPRINT
+USB-C-TH_TYPE-C-2P-90-4J-108
+PARTTYPE
+TYPE-C 2P 90 4J 108
+DESCRIPTION
+连接器类型:Type-C;公母:母;安装方式:弯插;触点数量:2P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+80℃;
+Component Kind
+Standard
+Unique ID
+gge128
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TYPE-C 2P 90 4J 108
+PCB Layer
+Default
+Symbol
+TYPE-C 2P 90 4J 108
+Designator
+J_USB
+LCSC Part Name
+Type-C 母 弯插
+Supplier Part
+C30167321
+Manufacturer
+SHOU HAN(首韩)
+Manufacturer Part
+TYPE-C 2P 90 4J 108
+Supplier Footprint
+弯插
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/TYPE-C%25202P%252090%25204J%2520108/31901298.html
+Supplier
+LCSC
+Connector Type
+Type-C
+Gender
+母
+Mounting Type
+弯插
+Number of Contacts
+2P
+Number of Ports
+1
+Current Rating-Power
+3A
+Voltage Rating
+20V
+Connect-Disconnect Life
+5千次
+Supplementary Features
+-
+Center Height
+-
+Length
+6.5mm
+Detection color
+黑色
+Operating Temperature
+-30℃~+80℃
+Name
+TYPE-C 2P 90 4J 108
+Description
+连接器类型:Type-C;公母:母;安装方式:弯插;触点数量:2P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+80℃;
 Reuse Block
 
 Group ID
@@ -4948,13 +4810,15 @@ Channel ID
 *
 ]
 (
+VBUS 
+C17-1 CL10A106KP8NNNC-1 Passive 
+U3-4 TP4054-42-SOT25R-VCC Passive 
+C18-1 CL10B104KB8NNNC-1 Passive 
+C20-1 CL10B104KB8NNNC-1 Passive 
+J_USB-1 TYPE-C 2P 90 4J 108-VCC Passive 
+)
+(
 GND 
-J_USB-A1B12 TYPE-C-31-M-12-GND Passive 
-J_USB-B1A12 TYPE-C-31-M-12-GND Passive 
-J_USB-4 TYPE-C-31-M-12-EH Passive 
-J_USB-3 TYPE-C-31-M-12-EH Passive 
-J_USB-2 TYPE-C-31-M-12-EH Passive 
-J_USB-1 TYPE-C-31-M-12-EH Passive 
 C17-2 CL10A106KP8NNNC-2 Passive 
 U3-2 TP4054-42-SOT25R-GND Passive 
 C19-2 CL10A475KP8NNNC-2 Input   
@@ -4987,8 +4851,6 @@ C25-2 CL10A105KA8NNNC-2 Input
 C26-2 CL10A105KA8NNNC-2 Input   
 C15-2 CL10B104KB8NNNC-2 Passive 
 C16-2 CL10B104KB8NNNC-2 Passive 
-R3-2 0603WAF5101T5E-2 Input   
-R4-2 0603WAF5101T5E-2 Input   
 R5-2 0603WAF1002T5E-2 Input   
 R8-2 0603WAF1001T5E-2 Input   
 C6-2 CL10C101JB8NNNC-2 Input   
@@ -5000,6 +4862,11 @@ C10-2 CL10C0R8BB8NNNC-2 Input
 C11-2 CL10C1R2CB8NNNC-2 Passive 
 C27-2 CL10C120JB8NNNC-2 Input   
 C28-2 CL10C120JB8NNNC-2 Input   
+J_USB-2 TYPE-C 2P 90 4J 108-GND Passive 
+J_USB-3 TYPE-C 2P 90 4J 108-EH Passive 
+J_USB-4 TYPE-C 2P 90 4J 108-EH Passive 
+J_USB-5 TYPE-C 2P 90 4J 108-EH Passive 
+J_USB-6 TYPE-C 2P 90 4J 108-EH Passive 
 J_EPD-6 AFC01-S24FCA-00-6 Passive 
 J_EPD-7 AFC01-S24FCA-00-7 Passive 
 J_EPD-17 AFC01-S24FCA-00-17 Passive 
@@ -5018,25 +4885,6 @@ C32-2 CL10A105KA8NNNC-2 Input
 R11-2 0603WAF4701T5E-2 Input   
 R12-2 0603WAF1004T5E-2 Input   
 R13-2 RC0603FR-072R2L-2 Input   
-)
-(
-VBUS 
-J_USB-A4B9 TYPE-C-31-M-12-VBUS Passive 
-J_USB-B4A9 TYPE-C-31-M-12-VBUS Passive 
-C17-1 CL10A106KP8NNNC-1 Passive 
-U3-4 TP4054-42-SOT25R-VCC Passive 
-C18-1 CL10B104KB8NNNC-1 Passive 
-C20-1 CL10B104KB8NNNC-1 Passive 
-)
-(
-CC1 
-J_USB-A5 TYPE-C-31-M-12-CC1 Passive 
-R3-1 0603WAF5101T5E-1 Input   
-)
-(
-CC2 
-J_USB-B5 TYPE-C-31-M-12-CC2 Passive 
-R4-1 0603WAF5101T5E-1 Input   
 )
 (
 PROG 
