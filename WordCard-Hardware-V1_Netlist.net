@@ -143,274 +143,6 @@ C0603_L1.6-W0.8-H0.8
 ]
 [
 DESIGNATOR
-C18
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C18
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge17
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-R3
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF5101TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF5101TCE
-PCB Layer
-Default
-Symbol
-0402WGF5101TCE
-Designator
-R3
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF5101TCE
-Supplier
-LCSC
-Supplier Part
-C25905
-LCSC Part Name
-厚膜电阻 5.1kΩ ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF5101TCE/26648.html
-Type
-厚膜电阻
-Value
-5.1kΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge18
-Name
-5.1kΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-R4
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF5101TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF5101TCE
-PCB Layer
-Default
-Symbol
-0402WGF5101TCE
-Designator
-R4
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF5101TCE
-Supplier
-LCSC
-Supplier Part
-C25905
-LCSC Part Name
-厚膜电阻 5.1kΩ ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF5101TCE/26648.html
-Type
-厚膜电阻
-Value
-5.1kΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge19
-Name
-5.1kΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-C20
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C20
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge20
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
 U3
 FOOTPRINT
 SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL
@@ -490,76 +222,6 @@ Name
 TP4054-42-SOT25R
 3D Model Title
 SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95
-
-*
-]
-[
-DESIGNATOR
-R5
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1002TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1002TCE
-PCB Layer
-Default
-Symbol
-0402WGF1002TCE
-Designator
-R5
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF1002TCE
-Supplier
-LCSC
-Supplier Part
-C25744
-LCSC Part Name
-厚膜电阻 10kΩ ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html
-Type
-厚膜电阻
-Value
-10kΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge58
-Name
-10kΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
 
 *
 ]
@@ -720,70 +382,6 @@ Name
 B2B-PH-K-S
 3D Model Title
 CONN-TH_B2B-PH-K-S
-
-*
-]
-[
-DESIGNATOR
-C21
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C21
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge29
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
 
 *
 ]
@@ -1021,146 +619,6 @@ SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95
 ]
 [
 DESIGNATOR
-R7
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF4700TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF4700TCE
-PCB Layer
-Default
-Symbol
-0402WGF4700TCE
-Designator
-R7
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF4700TCE
-Supplier
-LCSC
-Supplier Part
-C25117
-LCSC Part Name
-厚膜电阻 470Ω ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF4700TCE/25860.html
-Type
-厚膜电阻
-Value
-470Ω
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge27
-Name
-470Ω
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-R8
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1001TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1001TCE
-PCB Layer
-Default
-Symbol
-0402WGF1001TCE
-Designator
-R8
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF1001TCE
-Supplier
-LCSC
-Supplier Part
-C11702
-LCSC Part Name
-厚膜电阻 1kΩ ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html
-Type
-厚膜电阻
-Value
-1kΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge28
-Name
-1kΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
 U1
 FOOTPRINT
 QFN-48_L6.0-W6.0-P0.40-BL-EP3.8
@@ -1238,532 +696,6 @@ Name
 NRF52832-QFAA-R
 3D Model Title
 QFN-48_L6.0-W6.0-P0.40-BL-EP3.8
-
-*
-]
-[
-DESIGNATOR
-C1
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C1
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge31
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C3
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C3
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge33
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C4
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C4
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge34
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C6
-FOOTPRINT
-C0402
-PARTTYPE
-CL05C101JB5NNNC
-DESCRIPTION
-容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05C101JB5NNNC
-PCB Layer
-Default
-Symbol
-CL05C101JB5NNNC
-Designator
-C6
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05C101JB5NNNC
-Supplier
-LCSC
-Supplier Part
-C26409
-LCSC Part Name
-100pF ±5% 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05C101JB5NNNC/27153.html
-Value
-100pF
-Tolerance
-±5%
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Unique ID
-gge36
-Name
-100pF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C7
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C7
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier
-LCSC
-Supplier Part
-C52923
-LCSC Part Name
-1uF ±10% 25V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Unique ID
-gge37
-Name
-1uF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-L1
-FOOTPRINT
-L0805
-PARTTYPE
-MLZ2012N100LT000
-DESCRIPTION
-电感值:10uH;精度:±20%;额定电流:-;饱和电流(Isat):110mA;直流电阻(DCR):300mΩ;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-MLZ2012N100LT000
-PCB Layer
-Default
-Symbol
-MLZ2012N100LT000
-Designator
-L1
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-TDK
-Manufacturer Part
-MLZ2012N100LT000
-Supplier
-LCSC
-Supplier Part
-C88182
-LCSC Part Name
-10uH ±20% 110mA
-Supplier Footprint
-0805
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/MLZ2012N100LT000/89360.html
-Value
-10uH
-Tolerance
-±20%
-Current Rating
--
-Current - Saturation (Isat)
-110mA
-DC Resistance(DCR)
-300mΩ
-Q @ Frequency
--
-Frequency - Self Resonant
-2MHz
-Type
-叠层电感
-Magnetic Core
--
-Description
-电感值:10uH;精度:±20%;额定电流:-;饱和电流(Isat):110mA;直流电阻(DCR):300mΩ;
-Unique ID
-gge42
-Name
-10uH
-3D Model Title
-R0805_L2.0-W1.3-H0.6
-
-*
-]
-[
-DESIGNATOR
-L2
-FOOTPRINT
-IND-SMD_L1.0-W0.6
-PARTTYPE
-LQW15AN15NJ00D
-DESCRIPTION
-电感值:15nH;精度:±5%;额定电流:460mA;饱和电流(Isat):-;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-LQW15AN15NJ00D
-PCB Layer
-Default
-Symbol
-LQW15AN15NJ00D
-Designator
-L2
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-muRata(村田)
-Manufacturer Part
-LQW15AN15NJ00D
-Supplier
-LCSC
-Supplier Part
-C94079
-LCSC Part Name
-15nH ±5%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://atta.szlcsc.com/upload/public/pdf/source/20170325/1490427896379.pdf
-Value
-15nH
-Tolerance
-±5%
-Rated Current
-460mA
-Saturation Current (Isat)
--
-DC Resistance (DCR)
-160mΩ
-Ratings
--
-Description
-电感值:15nH;精度:±5%;额定电流:460mA;饱和电流(Isat):-;
-Unique ID
-gge43
-Name
-15nH
-3D Model Title
-IND-SMD_L1.0-W0.6
-
-*
-]
-[
-DESIGNATOR
-C2
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C2
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge32
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
 
 *
 ]
@@ -1898,340 +830,6 @@ Name
 32MHz
 3D Model Title
 CRYSTAL-SMD_4P-L3.2-W2.5-BL
-
-*
-]
-[
-DESIGNATOR
-C8
-FOOTPRINT
-C0402
-PARTTYPE
-CL05C220JB5NNNC
-DESCRIPTION
-容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05C220JB5NNNC
-PCB Layer
-Default
-Symbol
-CL05C220JB5NNNC
-Designator
-C8
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05C220JB5NNNC
-Supplier
-LCSC
-Supplier Part
-C70464
-LCSC Part Name
-22pF ±5% 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05C220JB5NNNC/71561.html
-Value
-22pF
-Tolerance
-±5%
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Unique ID
-gge38
-Name
-22pF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C9
-FOOTPRINT
-C0402
-PARTTYPE
-CL05C220JB5NNNC
-DESCRIPTION
-容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05C220JB5NNNC
-PCB Layer
-Default
-Symbol
-CL05C220JB5NNNC
-Designator
-C9
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05C220JB5NNNC
-Supplier
-LCSC
-Supplier Part
-C70464
-LCSC Part Name
-22pF ±5% 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05C220JB5NNNC/71561.html
-Value
-22pF
-Tolerance
-±5%
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Unique ID
-gge39
-Name
-22pF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-L3
-FOOTPRINT
-L0402
-PARTTYPE
-LQG15HS3N9S02D
-DESCRIPTION
-电感值:3.9nH;精度:-;额定电流:750mA;饱和电流(Isat):-;直流电阻(DCR):140mΩ;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-LQG15HS3N9S02D
-PCB Layer
-Default
-Symbol
-LQG15HS3N9S02D
-Designator
-L3
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-muRata(村田)
-Manufacturer Part
-LQG15HS3N9S02D
-Supplier
-LCSC
-Supplier Part
-C77109
-LCSC Part Name
-3.9nH
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://atta.szlcsc.com/upload/public/pdf/source/20180612/C185484_14F678484DDF036353DC67B6265A9221.pdf
-Value
-3.9nH
-Tolerance
--
-Rated Current
-750mA
-Saturation Current (Isat)
--
-DC Resistance (DCR)
-140mΩ
-Q @ Freq
-8@100MHz
-Frequency - Self Resonant
-6GHz
-Ratings
--
-Description
-电感值:3.9nH;精度:-;额定电流:750mA;饱和电流(Isat):-;直流电阻(DCR):140mΩ;
-Unique ID
-gge44
-Name
-3.9nH
-3D Model Title
-L0402_L1.0-W0.5-H0.5_BEAD
-
-*
-]
-[
-DESIGNATOR
-C12
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C12
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge49
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-R2
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1002TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1002TCE
-PCB Layer
-Default
-Symbol
-0402WGF1002TCE
-Designator
-R2
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF1002TCE
-Supplier
-LCSC
-Supplier Part
-C25744
-LCSC Part Name
-厚膜电阻 10kΩ ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html
-Type
-厚膜电阻
-Value
-10kΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge48
-Name
-10kΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
 
 *
 ]
@@ -2445,274 +1043,6 @@ C0603_L1.6-W0.8-H0.8
 ]
 [
 DESIGNATOR
-C25
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C25
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge26
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-R9
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1004TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1004TCE
-PCB Layer
-Default
-Symbol
-0402WGF1004TCE
-Designator
-R9
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF1004TCE
-Supplier
-LCSC
-Supplier Part
-C26083
-LCSC Part Name
-1MΩ ±1% 62.5mW 厚膜电阻
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1004TCE/26826.html
-Type
-厚膜电阻
-Value
-1MΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge54
-Name
-1MΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-R10
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1004TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1004TCE
-PCB Layer
-Default
-Symbol
-0402WGF1004TCE
-Designator
-R10
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF1004TCE
-Supplier
-LCSC
-Supplier Part
-C26083
-LCSC Part Name
-1MΩ ±1% 62.5mW 厚膜电阻
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1004TCE/26826.html
-Type
-厚膜电阻
-Value
-1MΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge55
-Name
-1MΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-C26
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C26
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge56
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
 SW1
 FOOTPRINT
 SW-SMD_TS-1187A-B-E-B
@@ -2876,134 +1206,6 @@ Unique ID
 gge10
 Name
 TS-1187A-B-E-B
-
-*
-]
-[
-DESIGNATOR
-C15
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C15
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge52
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C16
-FOOTPRINT
-C0402
-PARTTYPE
-CL05B104KO5NNNC
-DESCRIPTION
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05B104KO5NNNC
-PCB Layer
-Default
-Symbol
-CL05B104KO5NNNC
-Designator
-C16
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05B104KO5NNNC
-Supplier
-LCSC
-Supplier Part
-C1525
-LCSC Part Name
-100nF ±10% 16V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
-Value
-100nF
-Tolerance
-±10%
-Voltage Rating
-16V
-Temperature Coefficient
-X7R
-Description
-容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;
-Unique ID
-gge53
-Name
-100nF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
 
 *
 ]
@@ -3187,200 +1389,6 @@ HDR-TH_3P-P2.54-V-M_PZ254V-11-03P
 ]
 [
 DESIGNATOR
-R1
-FOOTPRINT
-R0402
-PARTTYPE
-0402WGF1003TCE
-DESCRIPTION
-电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402WGF1003TCE
-PCB Layer
-Default
-Symbol
-0402WGF1003TCE
-Designator
-R1
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-UNI-ROYAL(厚声)
-Manufacturer Part
-0402WGF1003TCE
-Supplier
-LCSC
-Supplier Part
-C25741
-LCSC Part Name
-厚膜电阻 100kΩ ±1%
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html
-Type
-厚膜电阻
-Value
-100kΩ
-Tolerance
-±1%
-Power(Watts)
-62.5mW
-Voltage-Supply(Max)
-50V
-Temperature Coefficient
-±100ppm/℃
-Operating Temperature
--55℃~+155℃
-Description
-电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
-Unique ID
-gge47
-Name
-100kΩ
-3D Model Title
-R0402_L1.0-W0.5-H0.4
-
-*
-]
-[
-DESIGNATOR
-C10
-FOOTPRINT
-C0402
-PARTTYPE
-V0R8C0402COG500NBT
-DESCRIPTION
-容值:0.8pF;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-V0R8C0402COG500NBT
-PCB Layer
-Default
-Symbol
-V0R8C0402COG500NBT
-Designator
-C10
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-VIIYONG(微容)
-Manufacturer Part
-V0R8C0402COG500NBT
-Supplier
-LCSC
-Supplier Part
-C609886
-LCSC Part Name
-±0.25pF 0.8pF 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/V0R8C0402COG500NBT/639891.html
-Value
-0.8pF
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:0.8pF;额定电压:50V;温度系数:C0G;
-Unique ID
-gge40
-Name
-0.8pF
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C11
-FOOTPRINT
-C0402
-PARTTYPE
-0402CG1R2B500NT
-DESCRIPTION
-容值:1.2pF;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-0402CG1R2B500NT
-PCB Layer
-Default
-Symbol
-0402CG1R2B500NT
-Designator
-C11
-Name
-1.2pF
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-FH(风华)
-Manufacturer Part
-0402CG1R2B500NT
-Supplier
-LCSC
-Supplier Part
-C575437
-LCSC Part Name
-±0.1pF 1.2pF 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/0402CG1R2B500NT/602002.html
-Value
-1.2pF
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:1.2pF;额定电压:50V;温度系数:C0G;
-Unique ID
-gge59
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
 X2
 FOOTPRINT
 CRYSTAL-SMD_L3.2-W1.5-1
@@ -3445,134 +1453,6 @@ CRYSTAL-SMD_L3.2-W1.5-1
 ]
 [
 DESIGNATOR
-C27
-FOOTPRINT
-C0402
-PARTTYPE
-CL05C120JB5NNNC
-DESCRIPTION
-容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05C120JB5NNNC
-PCB Layer
-Default
-Symbol
-CL05C120JB5NNNC
-Designator
-C27
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05C120JB5NNNC
-Supplier
-LCSC
-Supplier Part
-C26406
-LCSC Part Name
-12pF ±5% 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05C120JB5NNNC/27150.html
-Value
-12pF
-Tolerance
-±5%
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Name
-12pF
-Unique ID
-gge61
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
-C28
-FOOTPRINT
-C0402
-PARTTYPE
-CL05C120JB5NNNC
-DESCRIPTION
-容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05C120JB5NNNC
-PCB Layer
-Default
-Symbol
-CL05C120JB5NNNC
-Designator
-C28
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05C120JB5NNNC
-Supplier
-LCSC
-Supplier Part
-C26406
-LCSC Part Name
-12pF ±5% 50V
-Supplier Footprint
-0402
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05C120JB5NNNC/27150.html
-Value
-12pF
-Tolerance
-±5%
-Voltage Rating
-50V
-Temperature Coefficient
-C0G
-Description
-容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
-Name
-12pF
-Unique ID
-gge62
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-
-*
-]
-[
-DESIGNATOR
 U2
 FOOTPRINT
 SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL
@@ -3582,8 +1462,6 @@ DESCRIPTION
 接口类型:SPI;存储容量:128Mbit;时钟频率(fc):133MHz;
 Component Kind
 Standard
-Unique ID
-gge82
 Add into BOM
 yes
 Convert to PCB
@@ -3596,24 +1474,30 @@ Symbol
 W25Q128JVSIQTR
 Designator
 U2
-LCSC Part Name
-编带 支持双路/四路SPI接口的3V、128Mbit 串行闪存
-Supplier Part
-C97521
+Name
+W25Q128JVSIQ
+Reuse Block
+
+Group ID
+
+Channel ID
+
 Manufacturer
 Winbond(华邦)
 Manufacturer Part
 W25Q128JVSIQ
+Supplier
+LCSC
+Supplier Part
+C97521
+LCSC Part Name
+编带 支持双路/四路SPI接口的3V、128Mbit 串行闪存
 Supplier Footprint
 SOIC-8-208mil
 JLCPCB Part Class
 Basic Part
 Datasheet
 https://item.szlcsc.com/datasheet/W25Q128JVSIQ/98729.html
-Supplier
-LCSC
-3D Model Title
-SOIC-8_L5.3-W5.3-H1.9-LS7.9-P1.27
 Interface
 SPI
 Memory Size
@@ -3638,10 +1522,2130 @@ Operating Temperature
 -40℃~+85℃
 Features
 硬件写保护；绝对写保护；写使能锁存；软件写保护；上电复位
-Name
-W25Q128JVSIQ
 Description
 接口类型:SPI;存储容量:128Mbit;时钟频率(fc):133MHz;
+Unique ID
+gge82
+3D Model Title
+SOIC-8_L5.3-W5.3-H1.9-LS7.9-P1.27
+
+*
+]
+[
+DESIGNATOR
+C18
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C18
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge83
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C20
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C20
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge84
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C21
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C21
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge85
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C1
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge86
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C3
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge87
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C4
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge88
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C2
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge89
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C12
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge90
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C25
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C25
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge91
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C26
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C26
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge92
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C15
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C15
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge93
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C16
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10B104KB8NNNC
+PCB Layer
+Default
+Symbol
+CL10B104KB8NNNC
+Designator
+C16
+LCSC Part Name
+100nF ±10% 50V
+Supplier Part
+C1591
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Tolerance
+±10%
+Voltage Rating
+50V
+Temperature Coefficient
+X7R
+Name
+100nF
+Description
+容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;
+Unique ID
+gge94
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF5101T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF5101T5E
+PCB Layer
+Default
+Symbol
+0603WAF5101T5E
+Designator
+R3
+LCSC Part Name
+厚膜电阻 5.1kΩ ±1%
+Supplier Part
+C23186
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF5101T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+5.1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+5.1kΩ
+Description
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge95
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF5101T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF5101T5E
+PCB Layer
+Default
+Symbol
+0603WAF5101T5E
+Designator
+R4
+LCSC Part Name
+厚膜电阻 5.1kΩ ±1%
+Supplier Part
+C23186
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF5101T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+5.1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+5.1kΩ
+Description
+电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge96
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1002T5E
+PCB Layer
+Default
+Symbol
+0603WAF1002T5E
+Designator
+R5
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10kΩ
+Description
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge97
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1002T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1002T5E
+PCB Layer
+Default
+Symbol
+0603WAF1002T5E
+Designator
+R2
+LCSC Part Name
+厚膜电阻 10kΩ ±1% 100mW
+Supplier Part
+C25804
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1002T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+10kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+10kΩ
+Description
+电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge98
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF4700T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF4700T5E
+PCB Layer
+Default
+Symbol
+0603WAF4700T5E
+Designator
+R7
+LCSC Part Name
+厚膜电阻 470Ω ±1%
+Supplier Part
+C23179
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF4700T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF4700T5E/23906.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+470Ω
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+470Ω
+Description
+电阻类型:厚膜电阻;阻值:470Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge99
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1001T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1001T5E
+PCB Layer
+Default
+Symbol
+0603WAF1001T5E
+Designator
+R8
+LCSC Part Name
+1kΩ ±1% 100mW 厚膜电阻
+Supplier Part
+C21190
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1001T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+1kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+1kΩ
+Description
+电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge100
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C101JB8NNNC
+DESCRIPTION
+容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C101JB8NNNC
+PCB Layer
+Default
+Symbol
+CL10C101JB8NNNC
+Designator
+C6
+LCSC Part Name
+100pF ±5% 50V
+Supplier Part
+C14858
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C101JB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C101JB8NNNC/15530.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+100pF
+Description
+容值:100pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Unique ID
+gge101
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C7
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge102
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+L0603
+PARTTYPE
+MLZ1608N100LT000
+DESCRIPTION
+电感值:10uH;精度:±20%;额定电流:300mA;饱和电流(Isat):60mA;直流电阻(DCR):600mΩ;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+MLZ1608N100LT000
+PCB Layer
+Default
+Symbol
+MLZ1608N100LT000
+Designator
+L1
+LCSC Part Name
+10uH ±20% 60mA
+Supplier Part
+C194437
+Manufacturer
+TDK
+Manufacturer Part
+MLZ1608N100LT000
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MLZ1608N100LT000/235893.html
+Supplier
+LCSC
+3D Model Title
+L0603_L1.6-W0.8-H0.5_BEAD
+Value
+10uH
+Tolerance
+±20%
+Current Rating
+300mA
+Current - Saturation (Isat)
+60mA
+DC Resistance(DCR)
+600mΩ
+Q @ Frequency
+-
+Frequency - Self Resonant
+-
+Type
+叠层电感
+Application Grade
+消费级
+Name
+10uH
+Description
+电感值:10uH;精度:±20%;额定电流:300mA;饱和电流(Isat):60mA;直流电阻(DCR):600mΩ;
+Unique ID
+gge103
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L2
+FOOTPRINT
+L0603-RD
+PARTTYPE
+LQG18HN15NJ00D
+DESCRIPTION
+电感值:15nH;精度:±5%;额定电流:600mA;饱和电流(Isat):-;直流电阻(DCR):350mΩ;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LQG18HN15NJ00D
+PCB Layer
+Default
+Symbol
+LQG18HN15NJ00D
+Designator
+L2
+LCSC Part Name
+15nH ±5%
+Supplier Part
+C98006
+Manufacturer
+muRata(村田)
+Manufacturer Part
+LQG18HN15NJ00D
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LQG18HN15NJ00D/99215.html
+Supplier
+LCSC
+3D Model Title
+L0603-RD
+Value
+15nH
+Tolerance
+±5%
+Current Rating
+600mA
+Current - Saturation (Isat)
+-
+DC Resistance(DCR)
+350mΩ
+Q @ Frequency
+12@100MHz
+Frequency - Self Resonant
+2.8GHz
+Application Grade
+消费级
+Name
+15nH
+Description
+电感值:15nH;精度:±5%;额定电流:600mA;饱和电流(Isat):-;直流电阻(DCR):350mΩ;
+Unique ID
+gge104
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C220JB8NNNC
+DESCRIPTION
+容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C220JB8NNNC
+PCB Layer
+Default
+Name
+22pF
+Designator
+C8
+Symbol
+CL10C220JB8NNNC
+LCSC Part Name
+22pF ±5% 50V
+Supplier Part
+C1653
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C220JB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C220JB8NNNC/2005.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Description
+容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Unique ID
+gge105
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C220JB8NNNC
+DESCRIPTION
+容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C220JB8NNNC
+PCB Layer
+Default
+Name
+22pF
+Designator
+C9
+Symbol
+CL10C220JB8NNNC
+LCSC Part Name
+22pF ±5% 50V
+Supplier Part
+C1653
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C220JB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C220JB8NNNC/2005.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Description
+容值:22pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Unique ID
+gge106
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L3
+FOOTPRINT
+L0603-RD
+PARTTYPE
+LQG18HN3N9S00D
+DESCRIPTION
+电感值:3.9nH;额定电流:900mA;饱和电流(Isat):-;直流电阻(DCR):150mΩ;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LQG18HN3N9S00D
+PCB Layer
+Default
+Symbol
+LQG18HN3N9S00D
+Designator
+L3
+LCSC Part Name
+±0.3nH 3.9nH
+Supplier Part
+C442646
+Manufacturer
+muRata(村田)
+Manufacturer Part
+LQG18HN3N9S00D
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LQG18HN3N9S00D/443358.html
+Supplier
+LCSC
+3D Model Title
+L0603-RD
+Value
+3.9nH
+Current Rating
+900mA
+Current - Saturation (Isat)
+-
+DC Resistance(DCR)
+150mΩ
+Q @ Frequency
+12@100MHz
+Frequency - Self Resonant
+6GHz
+Ratings
+-
+Type
+叠层电感
+Name
+3.9nH
+Description
+电感值:3.9nH;额定电流:900mA;饱和电流(Isat):-;直流电阻(DCR):150mΩ;
+Unique ID
+gge107
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R9
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1004T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1004T5E
+PCB Layer
+Default
+Symbol
+0603WAF1004T5E
+Designator
+R9
+LCSC Part Name
+1MΩ ±1% 100mW 厚膜电阻
+Supplier Part
+C22935
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1004T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1004T5E/23662.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+1MΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+1MΩ
+Description
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge108
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R10
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1004T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1004T5E
+PCB Layer
+Default
+Symbol
+0603WAF1004T5E
+Designator
+R10
+LCSC Part Name
+1MΩ ±1% 100mW 厚膜电阻
+Supplier Part
+C22935
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1004T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1004T5E/23662.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+1MΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Name
+1MΩ
+Description
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge109
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+0603WAF1003T5E
+DESCRIPTION
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+0603WAF1003T5E
+PCB Layer
+Default
+Name
+100kΩ
+Designator
+R1
+Symbol
+0603WAF1003T5E
+LCSC Part Name
+厚膜电阻 100kΩ ±1% 100mW
+Supplier Part
+C25803
+Manufacturer
+UNI-ROYAL(厚声)
+Manufacturer Part
+0603WAF1003T5E
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html
+Supplier
+LCSC
+3D Model Title
+R0603
+Type
+厚膜电阻
+Value
+100kΩ
+Tolerance
+±1%
+Power(Watts)
+100mW
+Voltage-Supply(Max)
+75V
+Temperature Coefficient
+±100ppm/℃
+Operating Temperature
+-55℃~+155℃
+Description
+电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge110
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C0R8BB8NNNC
+DESCRIPTION
+容值:0.8pF;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C0R8BB8NNNC
+PCB Layer
+Default
+Symbol
+CL10C0R8BB8NNNC
+Designator
+C10
+LCSC Part Name
+±0.1pF 0.8pF 50V
+Supplier Part
+C21357
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C0R8BB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C0R8BB8NNNC/22074.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+0.8pF
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+0.8pF
+Description
+容值:0.8pF;额定电压:50V;温度系数:C0G;
+Unique ID
+gge111
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C1R2CB8NNNC
+DESCRIPTION
+容值:1.2pF;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C1R2CB8NNNC
+PCB Layer
+Default
+Symbol
+CL10C1R2CB8NNNC
+Designator
+C11
+LCSC Part Name
+±0.25pF 1.2pF 50V
+Supplier Part
+C170134
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C1R2CB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C1R2CB8NNNC/181519.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1.2pF
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+1.2pF
+Description
+容值:1.2pF;额定电压:50V;温度系数:C0G;
+Unique ID
+gge112
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C27
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C120JB8NNNC
+DESCRIPTION
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C120JB8NNNC
+PCB Layer
+Default
+Symbol
+CL10C120JB8NNNC
+Designator
+C27
+LCSC Part Name
+12pF ±5% 50V
+Supplier Part
+C38523
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C120JB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C120JB8NNNC/39506.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+12pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+12pF
+Description
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Unique ID
+gge113
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C28
+FOOTPRINT
+C0603
+PARTTYPE
+CL10C120JB8NNNC
+DESCRIPTION
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10C120JB8NNNC
+PCB Layer
+Default
+Symbol
+CL10C120JB8NNNC
+Designator
+C28
+LCSC Part Name
+12pF ±5% 50V
+Supplier Part
+C38523
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10C120JB8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10C120JB8NNNC/39506.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+12pF
+Tolerance
+±5%
+Voltage Rating
+50V
+Temperature Coefficient
+C0G
+Name
+12pF
+Description
+容值:12pF;精度:±5%;额定电压:50V;温度系数:C0G;
+Unique ID
+gge114
 Reuse Block
 
 Group ID
@@ -3674,24 +3678,30 @@ Symbol
 AFC01-S24FCA-00
 Designator
 J_EPD
-LCSC Part Name
-间距:0.5mm P数:24P 翻盖式 下接
-Supplier Part
-C262669
+Name
+AFC01-S24FCA-00
+Reuse Block
+
+Group ID
+
+Channel ID
+
 Manufacturer
 JS(钜硕电子)
 Manufacturer Part
 AFC01-S24FCA-00
+Supplier
+LCSC
+Supplier Part
+C262669
+LCSC Part Name
+间距:0.5mm P数:24P 翻盖式 下接
 Supplier Footprint
 SMD,P=0.5mm,卧贴
 JLCPCB Part Class
 Extended Part
 Datasheet
 https://item.szlcsc.com/datasheet/AFC01-S24FCA-00/253928.html
-Supplier
-LCSC
-3D Model Title
-FPC-SMD_24P-P0.50_AFC01-S24FCA-00
 Locking Feature
 翻盖式
 Contact Type
@@ -3706,30 +3716,24 @@ FFC, FCB Thickness
 0.3mm
 Height Above Board
 2mm
-Name
-AFC01-S24FCA-00
 Description
 锁定特性:翻盖式;触点类型:下接;触点数量:24P;间距:0.5mm;安装方式:卧贴;
 Unique ID
 gge63
-Reuse Block
-
-Group ID
-
-Channel ID
-
+3D Model Title
+FPC-SMD_24P-P0.50_AFC01-S24FCA-00
 
 *
 ]
 [
 DESIGNATOR
-L4
+D1
 FOOTPRINT
-L0805
+SOD-123FL_L2.7-W1.8-LS3.7-RD
 PARTTYPE
-CKCW0805H-47uH/K
+MBR0530
 DESCRIPTION
-电感值:47uH;精度:±10%;精度:±10%;额定电流:160mA;饱和电流(Isat):-;类型:非屏蔽电感;
+二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
 Component Kind
 Standard
 Add into BOM
@@ -3737,57 +3741,267 @@ yes
 Convert to PCB
 yes
 Device
-CKCW0805H-47uH/K
+MBR0530
 PCB Layer
 Default
 Symbol
-CKCW0805H-47UH/K
+MBR0530_C2983233
 Designator
-L4
-LCSC Part Name
-47uH ±10%
-Supplier Part
-C19188767
-Manufacturer
-CENKER(岑科)
-Manufacturer Part
-CKCW0805H-47uH/K
-Supplier Footprint
-0805
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/CKCW0805H-47uH%252FK/20411645.html
-Supplier
-LCSC
-3D Model Title
-R0805_L2.0-W1.3-H0.6
-Value
-47uH
-Tolerance
-±10%
-Current Rating
-160mA
-Current - Saturation(Isat)
--
-DC Resistance(DCR)
-4.42Ω
-Type
-非屏蔽电感
-Application Grade
-消费级
-Name
-47uH
-Description
-电感值:47uH;精度:±10%;精度:±10%;额定电流:160mA;饱和电流(Isat):-;类型:非屏蔽电感;
-Unique ID
-gge64
+D1
 Reuse Block
 
 Group ID
 
 Channel ID
 
+Manufacturer
+LGE(鲁光)
+Manufacturer Part
+MBR0530
+Supplier
+LCSC
+Supplier Part
+C2983233
+LCSC Part Name
+电压:30V 电流:0.5A
+Supplier Footprint
+SOD-123FL
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MBR0530/3419390.html
+Diode Configuration
+独立式
+Voltage - Forward(Vf@If)
+550mV@500mA
+Voltage - DC Reverse(Vr)
+30V
+Current - Rectified
+500mA
+Reverse Leakage Current (Ir)
+20uA@30V
+Operating Junction Temperature Range
+-55℃~+175℃
+Non-Repetitive Peak Forward Surge Current
+15A
+Power Dissipation
+410mW
+Description
+二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
+Name
+MBR0530
+Unique ID
+gge66
+3D Model Title
+SOD-123FL_L2.8-W1.8-H1.1-LS3.6
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+SOD-123FL_L2.7-W1.8-LS3.7-RD
+PARTTYPE
+MBR0530
+DESCRIPTION
+二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+MBR0530
+PCB Layer
+Default
+Symbol
+MBR0530_C2983233
+Designator
+D2
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+LGE(鲁光)
+Manufacturer Part
+MBR0530
+Supplier
+LCSC
+Supplier Part
+C2983233
+LCSC Part Name
+电压:30V 电流:0.5A
+Supplier Footprint
+SOD-123FL
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MBR0530/3419390.html
+Diode Configuration
+独立式
+Voltage - Forward(Vf@If)
+550mV@500mA
+Voltage - DC Reverse(Vr)
+30V
+Current - Rectified
+500mA
+Reverse Leakage Current (Ir)
+20uA@30V
+Operating Junction Temperature Range
+-55℃~+175℃
+Non-Repetitive Peak Forward Surge Current
+15A
+Power Dissipation
+410mW
+Description
+二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
+Name
+MBR0530
+Unique ID
+gge67
+3D Model Title
+SOD-123FL_L2.8-W1.8-H1.1-LS3.6
+
+*
+]
+[
+DESIGNATOR
+D3
+FOOTPRINT
+SOD-123FL_L2.7-W1.8-LS3.7-RD
+PARTTYPE
+MBR0530
+DESCRIPTION
+二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+MBR0530
+PCB Layer
+Default
+Symbol
+MBR0530_C2983233
+Designator
+D3
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+LGE(鲁光)
+Manufacturer Part
+MBR0530
+Supplier
+LCSC
+Supplier Part
+C2983233
+LCSC Part Name
+电压:30V 电流:0.5A
+Supplier Footprint
+SOD-123FL
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MBR0530/3419390.html
+Diode Configuration
+独立式
+Voltage - Forward(Vf@If)
+550mV@500mA
+Voltage - DC Reverse(Vr)
+30V
+Current - Rectified
+500mA
+Reverse Leakage Current (Ir)
+20uA@30V
+Operating Junction Temperature Range
+-55℃~+175℃
+Non-Repetitive Peak Forward Surge Current
+15A
+Power Dissipation
+410mW
+Description
+二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
+Name
+MBR0530
+Unique ID
+gge68
+3D Model Title
+SOD-123FL_L2.8-W1.8-H1.1-LS3.6
+
+*
+]
+[
+DESIGNATOR
+C30
+FOOTPRINT
+C0603
+PARTTYPE
+CC0603KRX5R8BB475
+DESCRIPTION
+容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CC0603KRX5R8BB475
+PCB Layer
+Default
+Symbol
+CC0603KRX5R8BB475
+Designator
+C30
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+YAGEO(国巨)
+Manufacturer Part
+CC0603KRX5R8BB475
+Supplier
+LCSC
+Supplier Part
+C326580
+LCSC Part Name
+4.7uF ±10% 25V
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CC0603KRX5R8BB475/306674.html
+Value
+4.7uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Description
+容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Name
+4.7uF
+Unique ID
+gge69
+3D Model Title
+C0603_L1.6-W0.8-H0.8
 
 *
 ]
@@ -3814,24 +4028,28 @@ Symbol
 SI1304BDL_C7419947
 Designator
 Q1
-LCSC Part Name
-耐压:30V 电流:800mA
-Supplier Part
-C7419947
+Reuse Block
+
+Group ID
+
+Channel ID
+
 Manufacturer
 TECH PUBLIC(台舟)
 Manufacturer Part
 SI1304BDL
+Supplier
+LCSC
+Supplier Part
+C7419947
+LCSC Part Name
+耐压:30V 电流:800mA
 Supplier Footprint
 SOT-323
 JLCPCB Part Class
 Extended Part
 Datasheet
 https://item.szlcsc.com/datasheet/SI1304BDL/8395195.html
-Supplier
-LCSC
-3D Model Title
-SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL
 Number
 1个N沟道
 Drain to Source Voltage
@@ -3860,102 +4078,26 @@ Output Capacitance(Coss)
 18.3pF
 Vgs
 ±12V
-Name
-SI1304BDL
 Description
 数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):800mA;导通电阻(RDS(on)):450mΩ@4.5V;耗散功率(Pd):360mW;阈值电压(Vgs(th)):1.2V;
+Name
+SI1304BDL
 Unique ID
 gge65
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-D1
-FOOTPRINT
-SOD-123FL_L2.7-W1.8-LS3.7-RD
-PARTTYPE
-MBR0530
-DESCRIPTION
-二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-MBR0530
-PCB Layer
-Default
-Symbol
-MBR0530_C2983233
-Designator
-D1
-LCSC Part Name
-电压:30V 电流:0.5A
-Supplier Part
-C2983233
-Manufacturer
-LGE(鲁光)
-Manufacturer Part
-MBR0530
-Supplier Footprint
-SOD-123FL
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/MBR0530/3419390.html
-Supplier
-LCSC
 3D Model Title
-SOD-123FL_L2.8-W1.8-H1.1-LS3.6
-Diode Configuration
-独立式
-Voltage - Forward(Vf@If)
-550mV@500mA
-Voltage - DC Reverse(Vr)
-30V
-Current - Rectified
-500mA
-Reverse Leakage Current (Ir)
-20uA@30V
-Operating Junction Temperature Range
--55℃~+175℃
-Non-Repetitive Peak Forward Surge Current
-15A
-Power Dissipation
-410mW
-Name
-MBR0530
-Description
-二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
-Unique ID
-gge66
-Reuse Block
-
-Group ID
-
-Channel ID
-
+SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL
 
 *
 ]
 [
 DESIGNATOR
-D2
+L4
 FOOTPRINT
-SOD-123FL_L2.7-W1.8-LS3.7-RD
+IND-SMD_L1.8-W1.3-1
 PARTTYPE
-MBR0530
+MWI0603LD470KST-HF
 DESCRIPTION
-二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
+电感值:47uH;精度:±10%;精度:±10%;额定电流:100mA;直流电阻(DCR):12Ω;
 Component Kind
 Standard
 Add into BOM
@@ -3963,177 +4105,105 @@ yes
 Convert to PCB
 yes
 Device
-MBR0530
+MWI0603LD470KST-HF
 PCB Layer
 Default
 Symbol
-MBR0530_C2983233
+MWI0603LD470KST-HF
 Designator
-D2
+L4
 LCSC Part Name
-电压:30V 电流:0.5A
+电感值：47.0uH 精度：±10% Irms：100mA 直流电阻（DCR）：12.00Ω
 Supplier Part
-C2983233
+C48946377
 Manufacturer
-LGE(鲁光)
+DDY(德立)/MYX(铭易轩)
 Manufacturer Part
-MBR0530
-Supplier Footprint
-SOD-123FL
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/MBR0530/3419390.html
-Supplier
-LCSC
-3D Model Title
-SOD-123FL_L2.8-W1.8-H1.1-LS3.6
-Diode Configuration
-独立式
-Voltage - Forward(Vf@If)
-550mV@500mA
-Voltage - DC Reverse(Vr)
-30V
-Current - Rectified
-500mA
-Reverse Leakage Current (Ir)
-20uA@30V
-Operating Junction Temperature Range
--55℃~+175℃
-Non-Repetitive Peak Forward Surge Current
-15A
-Power Dissipation
-410mW
-Name
-MBR0530
-Description
-二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
-Unique ID
-gge67
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-D3
-FOOTPRINT
-SOD-123FL_L2.7-W1.8-LS3.7-RD
-PARTTYPE
-MBR0530
-DESCRIPTION
-二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-MBR0530
-PCB Layer
-Default
-Symbol
-MBR0530_C2983233
-Designator
-D3
-LCSC Part Name
-电压:30V 电流:0.5A
-Supplier Part
-C2983233
-Manufacturer
-LGE(鲁光)
-Manufacturer Part
-MBR0530
-Supplier Footprint
-SOD-123FL
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/MBR0530/3419390.html
-Supplier
-LCSC
-3D Model Title
-SOD-123FL_L2.8-W1.8-H1.1-LS3.6
-Diode Configuration
-独立式
-Voltage - Forward(Vf@If)
-550mV@500mA
-Voltage - DC Reverse(Vr)
-30V
-Current - Rectified
-500mA
-Reverse Leakage Current (Ir)
-20uA@30V
-Operating Junction Temperature Range
--55℃~+175℃
-Non-Repetitive Peak Forward Surge Current
-15A
-Power Dissipation
-410mW
-Name
-MBR0530
-Description
-二极管配置:独立式;正向压降(Vf):550mV@500mA;直流反向耐压(Vr):30V;整流电流:500mA;
-Unique ID
-gge68
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C30
-FOOTPRINT
-C0603
-PARTTYPE
-CC0603KRX5R8BB475
-DESCRIPTION
-容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CC0603KRX5R8BB475
-PCB Layer
-Default
-Symbol
-CC0603KRX5R8BB475
-Designator
-C30
-LCSC Part Name
-4.7uF ±10% 25V
-Supplier Part
-C326580
-Manufacturer
-YAGEO(国巨)
-Manufacturer Part
-CC0603KRX5R8BB475
+MWI0603LD470KST-HF
 Supplier Footprint
 0603
 JLCPCB Part Class
 Extended Part
 Datasheet
-https://item.szlcsc.com/datasheet/CC0603KRX5R8BB475/306674.html
+https://item.szlcsc.com/datasheet/MWI0603LD470KST-HF/51264918.html
+Supplier
+LCSC
+3D Model Title
+IND-SMD_L1.8-W1.3-1
+Value
+47uH
+Tolerance
+±10%
+Current Rating
+100mA
+DC Resistance(DCR)
+12Ω
+Q @ Frequency
+14@2.5MHz
+Frequency - Self Resonant
+5MHz
+Type
+绕线片式电感
+Application Grade
+消费级
+Name
+47uH
+Description
+电感值:47uH;精度:±10%;精度:±10%;额定电流:100mA;直流电阻(DCR):12Ω;
+Unique ID
+gge115
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C29
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C29
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
 Supplier
 LCSC
 3D Model Title
 C0603_L1.6-W0.8-H0.8
 Value
-4.7uF
+1uF
 Tolerance
 ±10%
 Voltage Rating
@@ -4141,11 +4211,459 @@ Voltage Rating
 Temperature Coefficient
 X5R
 Name
-4.7uF
+1uF
 Description
-容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
 Unique ID
-gge69
+gge116
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C31
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C31
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge117
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C33
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C33
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge118
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C34
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C34
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge119
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C35
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C35
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge120
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C36
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C36
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge121
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C37
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C37
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge122
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C38
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+CL10A105KA8NNNC
+PCB Layer
+Default
+Symbol
+CL10A105KA8NNNC
+Designator
+C38
+LCSC Part Name
+1uF ±10% 25V
+Supplier Part
+C5673
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A105KA8NNNC
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+Supplier
+LCSC
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+1uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X5R
+Name
+1uF
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge123
 Reuse Block
 
 Group ID
@@ -4159,9 +4677,9 @@ Channel ID
 DESIGNATOR
 C32
 FOOTPRINT
-C0402
+C0603
 PARTTYPE
-CL05A105KA5NQNC
+CL10A105KA8NNNC
 DESCRIPTION
 容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
 Component Kind
@@ -4171,33 +4689,31 @@ yes
 Convert to PCB
 yes
 Device
-CL05A105KA5NQNC
+CL10A105KA8NNNC
 PCB Layer
 Default
 Symbol
-CL05A105KA5NQNC
+CL10A105KA8NNNC
 Designator
 C32
-Unique ID
-gge70
 LCSC Part Name
 1uF ±10% 25V
 Supplier Part
-C52923
+C5673
 Manufacturer
 SAMSUNG(三星)
 Manufacturer Part
-CL05A105KA5NQNC
+CL10A105KA8NNNC
 Supplier Footprint
-0402
+0603
 JLCPCB Part Class
-Basic Part
+Extended Part
 Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
+https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
 Supplier
 LCSC
 3D Model Title
-C0402_L1.0-W0.5-H0.5
+C0603_L1.6-W0.8-H0.8
 Value
 1uF
 Tolerance
@@ -4210,6 +4726,8 @@ Name
 1uF
 Description
 容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+Unique ID
+gge124
 Reuse Block
 
 Group ID
@@ -4223,11 +4741,11 @@ Channel ID
 DESIGNATOR
 R11
 FOOTPRINT
-R0402
+R0603
 PARTTYPE
-0402WGF4701TCE
+0603WAF4701T5E
 DESCRIPTION
-电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
 Component Kind
 Standard
 Add into BOM
@@ -4235,31 +4753,31 @@ yes
 Convert to PCB
 yes
 Device
-0402WGF4701TCE
+0603WAF4701T5E
 PCB Layer
 Default
 Symbol
-0402WGF4701TCE
+0603WAF4701T5E
 Designator
 R11
 LCSC Part Name
 厚膜电阻 4.7kΩ ±1%
 Supplier Part
-C25900
+C23162
 Manufacturer
 UNI-ROYAL(厚声)
 Manufacturer Part
-0402WGF4701TCE
+0603WAF4701T5E
 Supplier Footprint
-0402
+0603
 JLCPCB Part Class
 Basic Part
 Datasheet
-https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html
+https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html
 Supplier
 LCSC
 3D Model Title
-R0402_L1.0-W0.5-H0.4
+R0603
 Type
 厚膜电阻
 Value
@@ -4267,9 +4785,9 @@ Value
 Tolerance
 ±1%
 Power(Watts)
-62.5mW
+100mW
 Voltage-Supply(Max)
-50V
+75V
 Temperature Coefficient
 ±100ppm/℃
 Operating Temperature
@@ -4277,9 +4795,9 @@ Operating Temperature
 Name
 4.7kΩ
 Description
-电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
 Unique ID
-gge71
+gge125
 Reuse Block
 
 Group ID
@@ -4293,11 +4811,11 @@ Channel ID
 DESIGNATOR
 R12
 FOOTPRINT
-R0402
+R0603
 PARTTYPE
-0402WGF1004TCE
+0603WAF1004T5E
 DESCRIPTION
-电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
 Component Kind
 Standard
 Add into BOM
@@ -4305,33 +4823,31 @@ yes
 Convert to PCB
 yes
 Device
-0402WGF1004TCE
+0603WAF1004T5E
 PCB Layer
 Default
 Symbol
-0402WGF1004TCE
+0603WAF1004T5E
 Designator
 R12
-Unique ID
-gge72
 LCSC Part Name
-1MΩ ±1% 62.5mW 厚膜电阻
+1MΩ ±1% 100mW 厚膜电阻
 Supplier Part
-C26083
+C22935
 Manufacturer
 UNI-ROYAL(厚声)
 Manufacturer Part
-0402WGF1004TCE
+0603WAF1004T5E
 Supplier Footprint
-0402
+0603
 JLCPCB Part Class
 Basic Part
 Datasheet
-https://item.szlcsc.com/datasheet/0402WGF1004TCE/26826.html
+https://item.szlcsc.com/datasheet/0603WAF1004T5E/23662.html
 Supplier
 LCSC
 3D Model Title
-R0402_L1.0-W0.5-H0.4
+R0603
 Type
 厚膜电阻
 Value
@@ -4339,9 +4855,9 @@ Value
 Tolerance
 ±1%
 Power(Watts)
-62.5mW
+100mW
 Voltage-Supply(Max)
-50V
+75V
 Temperature Coefficient
 ±100ppm/℃
 Operating Temperature
@@ -4349,7 +4865,9 @@ Operating Temperature
 Name
 1MΩ
 Description
-电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;
+电阻类型:厚膜电阻;阻值:1MΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;
+Unique ID
+gge126
 Reuse Block
 
 Group ID
@@ -4363,11 +4881,11 @@ Channel ID
 DESIGNATOR
 R13
 FOOTPRINT
-R0402
+R0603
 PARTTYPE
-WR04W2R20FTL
+RC0603FR-072R2L
 DESCRIPTION
-电阻类型:厚膜电阻;阻值:2.2Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:-200ppm/℃~+400ppm/℃;
+电阻类型:厚膜电阻;阻值:2.2Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±200ppm/℃;
 Component Kind
 Standard
 Add into BOM
@@ -4375,31 +4893,31 @@ yes
 Convert to PCB
 yes
 Device
-WR04W2R20FTL
+RC0603FR-072R2L
 PCB Layer
 Default
 Symbol
-WR04W2R20FTL
+RC0603FR-072R2L
 Designator
 R13
 LCSC Part Name
-厚膜电阻 2.2Ω ±1% 62.5mW
+厚膜电阻 2.2Ω ±1%
 Supplier Part
-C170284
+C112307
 Manufacturer
-Walsin(华新科)
+YAGEO(国巨)
 Manufacturer Part
-WR04W2R20FTL
+RC0603FR-072R2L
 Supplier Footprint
-0402
+0603
 JLCPCB Part Class
 Extended Part
 Datasheet
-https://item.szlcsc.com/datasheet/WR04W2R20FTL/181670.html
+https://item.szlcsc.com/datasheet/RC0603FR-072R2L/113539.html
 Supplier
 LCSC
 3D Model Title
-R0402_L1.0-W0.5-H0.4
+R0603
 Type
 厚膜电阻
 Value
@@ -4407,531 +4925,19 @@ Value
 Tolerance
 ±1%
 Power(Watts)
-62.5mW
+100mW
 Voltage-Supply(Max)
-50V
+75V
 Temperature Coefficient
--200ppm/℃~+400ppm/℃
+±200ppm/℃
 Operating Temperature
 -55℃~+155℃
 Name
 2.2Ω
 Description
-电阻类型:厚膜电阻;阻值:2.2Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:-200ppm/℃~+400ppm/℃;
+电阻类型:厚膜电阻;阻值:2.2Ω;精度:±1%;功率:100mW;工作电压:75V;温度系数:±200ppm/℃;
 Unique ID
-gge73
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C29
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C29
-Unique ID
-gge74
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C31
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C31
-Unique ID
-gge75
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C33
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C33
-Unique ID
-gge76
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C34
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C34
-Unique ID
-gge77
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C35
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C35
-Unique ID
-gge78
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C36
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C36
-Unique ID
-gge79
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C37
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C37
-Unique ID
-gge80
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Reuse Block
-
-Group ID
-
-Channel ID
-
-
-*
-]
-[
-DESIGNATOR
-C38
-FOOTPRINT
-C0402
-PARTTYPE
-CL05A105KA5NQNC
-DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-CL05A105KA5NQNC
-PCB Layer
-Default
-Symbol
-CL05A105KA5NQNC
-Designator
-C38
-Unique ID
-gge81
-LCSC Part Name
-1uF ±10% 25V
-Supplier Part
-C52923
-Manufacturer
-SAMSUNG(三星)
-Manufacturer Part
-CL05A105KA5NQNC
-Supplier Footprint
-0402
-JLCPCB Part Class
-Basic Part
-Datasheet
-https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html
-Supplier
-LCSC
-3D Model Title
-C0402_L1.0-W0.5-H0.5
-Value
-1uF
-Tolerance
-±10%
-Voltage Rating
-25V
-Temperature Coefficient
-X5R
-Name
-1uF
-Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+gge127
 Reuse Block
 
 Group ID
@@ -4950,92 +4956,92 @@ J_USB-3 TYPE-C-31-M-12-EH Passive
 J_USB-2 TYPE-C-31-M-12-EH Passive 
 J_USB-1 TYPE-C-31-M-12-EH Passive 
 C17-2 CL10A106KP8NNNC-2 Passive 
-C18-2 CL05B104KO5NNNC-2 Passive 
-R3-2 0402WGF5101TCE-2 Input   
-R4-2 0402WGF5101TCE-2 Input   
-C20-2 CL05B104KO5NNNC-2 Passive 
 U3-2 TP4054-42-SOT25R-GND Passive 
-R5-2 0402WGF1002TCE-2 Input   
 C19-2 CL10A475KP8NNNC-2 Input   
 C22-2 CL10A475KP8NNNC-2 Input   
 U6-3 FS8205A-S2 Passive 
-R8-2 0402WGF1001TCE-2 Input   
 U1-31 NRF52832-QFAA-R-VSS Passive 
 U1-45 NRF52832-QFAA-R-VSS Passive 
 U1-49 NRF52832-QFAA-R-EP Passive 
-C1-2 CL05B104KO5NNNC-2 Passive 
-C3-2 CL05B104KO5NNNC-2 Passive 
-C4-2 CL05B104KO5NNNC-2 Passive 
-C6-2 CL05C101JB5NNNC-2 Input   
-C7-2 CL05A105KA5NQNC-2 Passive 
-C2-2 CL05B104KO5NNNC-2 Passive 
 C5-2 CL10A475KP8NNNC-2 Input   
 X1-4 X322532MOB4SI-GND Passive 
 X1-2 X322532MOB4SI-GND Passive 
-C8-2 CL05C220JB5NNNC-2 Passive 
-C9-2 CL05C220JB5NNNC-2 Passive 
-C12-2 CL05B104KO5NNNC-2 Passive 
 U4-1 XC6206P332MR-VSS Passive 
 C23-2 CL10A475KP8NNNC-2 Input   
 C24-2 CL10A475KP8NNNC-2 Input   
-C25-2 CL05B104KO5NNNC-2 Passive 
-R10-2 0402WGF1004TCE-2 Input   
-C26-2 CL05B104KO5NNNC-2 Passive 
 SW1-3 TS-1187A-B-E-B-C Passive 
 SW1-4 TS-1187A-B-E-B-D Passive 
 SW2-3 TS-1187A-B-E-B-C Passive 
 SW2-4 TS-1187A-B-E-B-D Passive 
-C15-2 CL05B104KO5NNNC-2 Passive 
-C16-2 CL05B104KO5NNNC-2 Passive 
 J_SWD-4 PZ254V-11-05P-4 Passive 
 J_UART-3 PZ254V-11-03P-3 Passive 
-C10-2 V0R8C0402COG500NBT-2 Passive 
-C11-2 0402CG1R2B500NT-2 Passive 
-C27-2 CL05C120JB5NNNC-2 Input   
-C28-2 CL05C120JB5NNNC-2 Input   
 U2-4 W25Q128JVSIQ-GND Passive 
+C18-2 CL10B104KB8NNNC-2 Passive 
+C20-2 CL10B104KB8NNNC-2 Passive 
+C1-2 CL10B104KB8NNNC-2 Passive 
+C3-2 CL10B104KB8NNNC-2 Passive 
+C4-2 CL10B104KB8NNNC-2 Passive 
+C2-2 CL10B104KB8NNNC-2 Passive 
+C12-2 CL10B104KB8NNNC-2 Passive 
+C25-2 CL10A105KA8NNNC-2 Input   
+C26-2 CL10A105KA8NNNC-2 Input   
+C15-2 CL10B104KB8NNNC-2 Passive 
+C16-2 CL10B104KB8NNNC-2 Passive 
+R3-2 0603WAF5101T5E-2 Input   
+R4-2 0603WAF5101T5E-2 Input   
+R5-2 0603WAF1002T5E-2 Input   
+R8-2 0603WAF1001T5E-2 Input   
+C6-2 CL10C101JB8NNNC-2 Input   
+C7-2 CL10A105KA8NNNC-2 Input   
+C8-2 CL10C220JB8NNNC-2 Passive 
+C9-2 CL10C220JB8NNNC-2 Passive 
+R10-2 0603WAF1004T5E-2 Input   
+C10-2 CL10C0R8BB8NNNC-2 Input   
+C11-2 CL10C1R2CB8NNNC-2 Passive 
+C27-2 CL10C120JB8NNNC-2 Input   
+C28-2 CL10C120JB8NNNC-2 Input   
 J_EPD-6 AFC01-S24FCA-00-6 Passive 
 J_EPD-7 AFC01-S24FCA-00-7 Passive 
 J_EPD-17 AFC01-S24FCA-00-17 Passive 
 J_EPD-25 AFC01-S24FCA-00-25 Passive 
 J_EPD-26 AFC01-S24FCA-00-26 Passive 
 D1-2 MBR0530-2 Passive 
-C32-2 CL05A105KA5NQNC-2 Passive 
-R11-2 0402WGF4701TCE-2 Input   
-R12-2 0402WGF1004TCE-2 Input   
-R13-2 WR04W2R20FTL-2 Passive 
-C29-2 CL05A105KA5NQNC-2 Passive 
-C31-2 CL05A105KA5NQNC-2 Passive 
-C33-2 CL05A105KA5NQNC-2 Passive 
-C34-2 CL05A105KA5NQNC-2 Passive 
-C35-2 CL05A105KA5NQNC-2 Passive 
-C36-2 CL05A105KA5NQNC-2 Passive 
-C37-2 CL05A105KA5NQNC-2 Passive 
-C38-2 CL05A105KA5NQNC-2 Passive 
+C29-2 CL10A105KA8NNNC-2 Input   
+C31-2 CL10A105KA8NNNC-2 Input   
+C33-2 CL10A105KA8NNNC-2 Input   
+C34-2 CL10A105KA8NNNC-2 Input   
+C35-2 CL10A105KA8NNNC-2 Input   
+C36-2 CL10A105KA8NNNC-2 Input   
+C37-2 CL10A105KA8NNNC-2 Input   
+C38-2 CL10A105KA8NNNC-2 Input   
+C32-2 CL10A105KA8NNNC-2 Input   
+R11-2 0603WAF4701T5E-2 Input   
+R12-2 0603WAF1004T5E-2 Input   
+R13-2 RC0603FR-072R2L-2 Input   
 )
 (
 VBUS 
 J_USB-A4B9 TYPE-C-31-M-12-VBUS Passive 
 J_USB-B4A9 TYPE-C-31-M-12-VBUS Passive 
 C17-1 CL10A106KP8NNNC-1 Passive 
-C18-1 CL05B104KO5NNNC-1 Passive 
-C20-1 CL05B104KO5NNNC-1 Passive 
 U3-4 TP4054-42-SOT25R-VCC Passive 
+C18-1 CL10B104KB8NNNC-1 Passive 
+C20-1 CL10B104KB8NNNC-1 Passive 
 )
 (
 CC1 
 J_USB-A5 TYPE-C-31-M-12-CC1 Passive 
-R3-1 0402WGF5101TCE-1 Input   
+R3-1 0603WAF5101T5E-1 Input   
 )
 (
 CC2 
 J_USB-B5 TYPE-C-31-M-12-CC2 Passive 
-R4-1 0402WGF5101TCE-1 Input   
+R4-1 0603WAF5101T5E-1 Input   
 )
 (
 PROG 
 U3-5 TP4054-42-SOT25R-PROG Passive 
-R5-1 0402WGF1002TCE-1 Input   
+R5-1 0603WAF1002T5E-1 Input   
 )
 (
 BATP 
@@ -5043,23 +5049,17 @@ U3-3 TP4054-42-SOT25R-BAT Passive
 C19-1 CL10A475KP8NNNC-1 Input   
 J_BAT-1 B2B-PH-K-S-1 Passive 
 C22-1 CL10A475KP8NNNC-1 Input   
-R7-1 0402WGF4700TCE-1 Input   
 U4-3 XC6206P332MR-VIN Passive 
 C23-1 CL10A475KP8NNNC-1 Input   
-R9-1 0402WGF1004TCE-1 Input   
+R7-1 0603WAF4700T5E-1 Input   
+R9-1 0603WAF1004T5E-1 Input   
 )
 (
 BATN 
 J_BAT-2 B2B-PH-K-S-2 Passive 
-C21-2 CL05B104KO5NNNC-2 Passive 
 U5-6 DW01A-VSS Passive 
 U6-1 FS8205A-S1 Passive 
-)
-(
-DWVCC 
-C21-1 CL05B104KO5NNNC-1 Passive 
-U5-5 DW01A-VDD Passive 
-R7-2 0402WGF4700TCE-2 Input   
+C21-2 CL10B104KB8NNNC-2 Passive 
 )
 (
 DWOD 
@@ -5069,12 +5069,18 @@ U6-6 FS8205A-G1 Passive
 (
 DWCS 
 U5-2 DW01A-CSI Passive 
-R8-1 0402WGF1001TCE-1 Input   
+R8-1 0603WAF1001T5E-1 Input   
 )
 (
 DWOC 
 U5-3 DW01A-OC Passive 
 U6-4 FS8205A-G2 Passive 
+)
+(
+DWVCC 
+U5-5 DW01A-VDD Passive 
+C21-1 CL10B104KB8NNNC-1 Passive 
+R7-2 0603WAF4700T5E-2 Input   
 )
 (
 FSD 
@@ -5084,19 +5090,19 @@ U6-5 FS8205A-D1/D2 Passive
 (
 DEC1 
 U1-1 NRF52832-QFAA-R-DEC1 Passive 
-C1-1 CL05B104KO5NNNC-1 Passive 
+C1-1 CL10B104KB8NNNC-1 Passive 
 )
 (
 XL1 
 U1-2 NRF52832-QFAA-R-P0.00/XL1 Passive 
 X2-1 FC-135 32.7680KA-A3-1 Passive 
-C27-1 CL05C120JB5NNNC-1 Input   
+C27-1 CL10C120JB8NNNC-1 Input   
 )
 (
 XL2 
 U1-3 NRF52832-QFAA-R-P0.01/XL2 Passive 
 X2-2 FC-135 32.7680KA-A3-2 Passive 
-C28-1 CL05C120JB5NNNC-1 Input   
+C28-1 CL10C120JB8NNNC-1 Input   
 )
 (
 FMOSI 
@@ -5111,9 +5117,9 @@ U2-6 W25Q128JVSIQ-CLK Passive
 (
 VADC 
 U1-6 NRF52832-QFAA-R-P0.04/AIN2 Passive 
-R9-2 0402WGF1004TCE-2 Input   
-R10-1 0402WGF1004TCE-1 Input   
-C26-1 CL05B104KO5NNNC-1 Passive 
+C26-1 CL10A105KA8NNNC-1 Input   
+R9-2 0603WAF1004T5E-2 Input   
+R10-1 0603WAF1004T5E-1 Input   
 )
 (
 UTX 
@@ -5130,45 +5136,45 @@ J_UART-2 PZ254V-11-03P-2 Passive
 U1-13 NRF52832-QFAA-R-VDD Passive 
 U1-36 NRF52832-QFAA-R-VDD Passive 
 U1-48 NRF52832-QFAA-R-VDD Passive 
-C3-1 CL05B104KO5NNNC-1 Passive 
-C4-1 CL05B104KO5NNNC-1 Passive 
-C2-1 CL05B104KO5NNNC-1 Passive 
 C5-1 CL10A475KP8NNNC-1 Input   
-C12-1 CL05B104KO5NNNC-1 Passive 
-R2-1 0402WGF1002TCE-1 Input   
 U4-2 XC6206P332MR-VOUT Passive 
 C24-1 CL10A475KP8NNNC-1 Input   
-C25-1 CL05B104KO5NNNC-1 Passive 
 J_SWD-1 PZ254V-11-05P-1 Passive 
-R1-1 0402WGF1003TCE-1 Input   
 U2-3 W25Q128JVSIQ-IO2 Passive 
 U2-7 W25Q128JVSIQ-IO3 Passive 
 U2-8 W25Q128JVSIQ-VCC Passive 
+C3-1 CL10B104KB8NNNC-1 Passive 
+C4-1 CL10B104KB8NNNC-1 Passive 
+C2-1 CL10B104KB8NNNC-1 Passive 
+C12-1 CL10B104KB8NNNC-1 Passive 
+C25-1 CL10A105KA8NNNC-1 Input   
+R2-1 0603WAF1002T5E-1 Input   
+R1-1 0603WAF1003T5E-1 Input   
 J_EPD-15 AFC01-S24FCA-00-15 Passive 
 J_EPD-16 AFC01-S24FCA-00-16 Passive 
-L4-1 CKCW0805H-47uH/K-1 Passive 
-C32-1 CL05A105KA5NQNC-1 Passive 
-C31-1 CL05A105KA5NQNC-1 Passive 
+L4-1 MWI0603LD470KST-HF-1 Passive 
+C31-1 CL10A105KA8NNNC-1 Input   
+C32-1 CL10A105KA8NNNC-1 Input   
 )
 (
 KEYR 
 U1-16 NRF52832-QFAA-R-P0.13 Passive 
 SW1-1 TS-1187A-B-E-B-A Passive 
 SW1-2 TS-1187A-B-E-B-B Passive 
-C15-1 CL05B104KO5NNNC-1 Passive 
+C15-1 CL10B104KB8NNNC-1 Passive 
 )
 (
 KEYL 
 U1-17 NRF52832-QFAA-R-P0.14/TRACE3 Passive 
 SW2-1 TS-1187A-B-E-B-A Passive 
 SW2-2 TS-1187A-B-E-B-B Passive 
-C16-1 CL05B104KO5NNNC-1 Passive 
+C16-1 CL10B104KB8NNNC-1 Passive 
 )
 (
 NRST 
 U1-24 NRF52832-QFAA-R-P0.21/RESET Passive 
 J_SWD-5 PZ254V-11-05P-5 Passive 
-R1-2 0402WGF1003TCE-2 Input   
+R1-2 0603WAF1003T5E-2 Input   
 )
 (
 SWCLK 
@@ -5198,25 +5204,25 @@ J_EPD-11 AFC01-S24FCA-00-11 Passive
 (
 ANTP 
 U1-30 NRF52832-QFAA-R-ANT Passive 
-L3-1 LQG15HS3N9S02D-1 Passive 
-C10-1 V0R8C0402COG500NBT-1 Passive 
+L3-1 LQG18HN3N9S00D-1 Passive 
+C10-1 CL10C0R8BB8NNNC-1 Input   
 )
 (
 DEC3 
 U1-33 NRF52832-QFAA-R-DEC3 Passive 
-C6-1 CL05C101JB5NNNC-1 Input   
+C6-1 CL10C101JB8NNNC-1 Input   
 )
 (
 XTAL1 
 U1-34 NRF52832-QFAA-R-XC1 Passive 
 X1-1 X322532MOB4SI-OSC1 Passive 
-C8-1 CL05C220JB5NNNC-1 Passive 
+C8-1 CL10C220JB8NNNC-1 Passive 
 )
 (
 XTAL2 
 U1-35 NRF52832-QFAA-R-XC2 Passive 
 X1-3 X322532MOB4SI-OSC2 Passive 
-C9-1 CL05C220JB5NNNC-1 Passive 
+C9-1 CL10C220JB8NNNC-1 Passive 
 )
 (
 ECS 
@@ -5241,94 +5247,94 @@ U2-2 W25Q128JVSIQ-DO Passive
 (
 FCS 
 U1-41 NRF52832-QFAA-R-P0.29/AIN5 Passive 
-R2-2 0402WGF1002TCE-2 Input   
 U2-1 W25Q128JVSIQ-CS# Passive 
+R2-2 0603WAF1002T5E-2 Input   
 )
 (
 DEC4 
 U1-46 NRF52832-QFAA-R-DEC4 Passive 
-C7-1 CL05A105KA5NQNC-1 Passive 
-L2-2 LQW15AN15NJ00D-2 Passive 
+C7-1 CL10A105KA8NNNC-1 Input   
+L2-2 LQG18HN15NJ00D-2 Passive 
 )
 (
 DCC 
 U1-47 NRF52832-QFAA-R-DCC Passive 
-L1-1 MLZ2012N100LT000-1 Passive 
+L1-1 MLZ1608N100LT000-1 Passive 
 )
 (
 DCCM 
-L1-2 MLZ2012N100LT000-2 Passive 
-L2-1 LQW15AN15NJ00D-1 Passive 
+L1-2 MLZ1608N100LT000-2 Passive 
+L2-1 LQG18HN15NJ00D-1 Passive 
 )
 (
 ANT 
-L3-2 LQG15HS3N9S02D-2 Passive 
-C11-1 0402CG1R2B500NT-1 Passive 
+L3-2 LQG18HN3N9S00D-2 Passive 
+C11-1 CL10C1R2CB8NNNC-1 Passive 
 )
 (
 GDR 
 J_EPD-2 AFC01-S24FCA-00-2 Passive 
 Q1-1 SI1304BDL-G Passive 
-R12-1 0402WGF1004TCE-1 Input   
+R12-1 0603WAF1004T5E-1 Input   
 )
 (
 RESE 
 J_EPD-3 AFC01-S24FCA-00-3 Passive 
 Q1-2 SI1304BDL-S Passive 
-R13-1 WR04W2R20FTL-1 Passive 
+R13-1 RC0603FR-072R2L-1 Input   
 )
 (
 VSH2 
 J_EPD-5 AFC01-S24FCA-00-5 Passive 
-C29-1 CL05A105KA5NQNC-1 Passive 
+C29-1 CL10A105KA8NNNC-1 Input   
 )
 (
 BS1 
 J_EPD-8 AFC01-S24FCA-00-8 Passive 
-R11-1 0402WGF4701TCE-1 Input   
+R11-1 0603WAF4701T5E-1 Input   
 )
 (
 VDD 
 J_EPD-18 AFC01-S24FCA-00-18 Passive 
-C33-1 CL05A105KA5NQNC-1 Passive 
+C33-1 CL10A105KA8NNNC-1 Input   
 )
 (
 VSH1 
 J_EPD-20 AFC01-S24FCA-00-20 Passive 
-C34-1 CL05A105KA5NQNC-1 Passive 
+C34-1 CL10A105KA8NNNC-1 Input   
 )
 (
 PREVGH 
 J_EPD-21 AFC01-S24FCA-00-21 Passive 
 D3-2 MBR0530-2 Passive 
-C35-1 CL05A105KA5NQNC-1 Passive 
+C35-1 CL10A105KA8NNNC-1 Input   
 )
 (
 VSL 
 J_EPD-22 AFC01-S24FCA-00-22 Passive 
-C36-1 CL05A105KA5NQNC-1 Passive 
+C36-1 CL10A105KA8NNNC-1 Input   
 )
 (
 PREVGL 
 J_EPD-23 AFC01-S24FCA-00-23 Passive 
 D2-1 MBR0530-1 Passive 
-C37-1 CL05A105KA5NQNC-1 Passive 
+C37-1 CL10A105KA8NNNC-1 Input   
 )
 (
 VCOM 
 J_EPD-24 AFC01-S24FCA-00-24 Passive 
-C38-1 CL05A105KA5NQNC-1 Passive 
-)
-(
-SW 
-L4-2 CKCW0805H-47uH/K-2 Passive 
-Q1-3 SI1304BDL-D Passive 
-D3-1 MBR0530-1 Passive 
-C30-2 CC0603KRX5R8BB475-2 Passive 
+C38-1 CL10A105KA8NNNC-1 Input   
 )
 (
 EPX 
 D1-1 MBR0530-1 Passive 
 D2-2 MBR0530-2 Passive 
 C30-1 CC0603KRX5R8BB475-1 Passive 
+)
+(
+SW 
+D3-1 MBR0530-1 Passive 
+C30-2 CC0603KRX5R8BB475-2 Passive 
+Q1-3 SI1304BDL-D Passive 
+L4-2 MWI0603LD470KST-HF-2 Passive 
 )
