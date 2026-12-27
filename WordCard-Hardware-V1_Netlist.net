@@ -3044,8 +3044,6 @@ DESCRIPTION
 插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:磷青铜;触头镀层:锡;工作温度:-40℃~+105℃;
 Component Kind
 Standard
-Unique ID
-gge131
 Add into BOM
 yes
 Convert to PCB
@@ -3058,24 +3056,30 @@ Symbol
 532610271_C177225
 Designator
 J_BAT
-LCSC Part Name
-1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
-Supplier Part
-C177225
+Name
+532610271
+Reuse Block
+
+Group ID
+
+Channel ID
+
 Manufacturer
 MOLEX
 Manufacturer Part
 532610271
+Supplier
+LCSC
+Supplier Part
+C177225
+LCSC Part Name
+1x2P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
 Supplier Footprint
 SMD,P=1.25mm,卧贴
 JLCPCB Part Class
 Extended Part
 Datasheet
 https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/532/53261/532610271_sd.pdf?inline
-Supplier
-LCSC
-3D Model Title
-CONN-SMD_532610271
 Pins Structure
 1x2P
 Pitch
@@ -3116,16 +3120,12 @@ X-Length of Bottom Edge on Board (Spacing Line)
 7.65mm
 Y-Width of Bottom Edge on Board
 5.2mm
-Name
-532610271
 Description
 插针结构:1x2P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:1A;触头材质:磷青铜;触头镀层:锡;工作温度:-40℃~+105℃;
-Reuse Block
-
-Group ID
-
-Channel ID
-
+Unique ID
+gge131
+3D Model Title
+CONN-SMD_532610271
 
 *
 ]
@@ -3133,11 +3133,11 @@ Channel ID
 DESIGNATOR
 J_EPD
 FOOTPRINT
-FPC-SMD_24P-P0.50_AFC01-S24FCA-00
+FPC-SMD_AFC07-S24ECA-00
 PARTTYPE
-AFC01-S24FCA-00
+AFC07-S24ECA-00
 DESCRIPTION
-锁定特性:翻盖式;触点类型:下接;触点数量:24P;间距:0.5mm;安装方式:卧贴;
+锁定特性:抽屉式;触点类型:上接;触点数量:24P;间距:0.5mm;安装类型:卧贴;
 Component Kind
 Standard
 Add into BOM
@@ -3145,15 +3145,15 @@ yes
 Convert to PCB
 yes
 Device
-AFC01-S24FCA-00
+AFC07-S24ECA-00
 PCB Layer
 Default
 Symbol
-AFC01-S24FCA-00
+AFC07-S24ECA-00
 Designator
 J_EPD
 Name
-AFC01-S24FCA-00
+AFC07-S24ECA-00
 Reuse Block
 
 Group ID
@@ -3163,23 +3163,23 @@ Channel ID
 Manufacturer
 JS(钜硕电子)
 Manufacturer Part
-AFC01-S24FCA-00
+AFC07-S24ECA-00
 Supplier
 LCSC
 Supplier Part
-C262669
+C262643
 LCSC Part Name
-间距:0.5mm P数:24P 翻盖式 下接
+间距:0.5mm P数:24P 抽屉式 上接
 Supplier Footprint
 SMD,P=0.5mm,卧贴
 JLCPCB Part Class
 Extended Part
 Datasheet
-https://item.szlcsc.com/datasheet/AFC01-S24FCA-00/253928.html
+https://atta.szlcsc.com/upload/public/pdf/source/20190726/C11082_A2E7B12387019CE4314BB5199EE0FDF4.pdf
 Locking Feature
-翻盖式
+抽屉式
 Contact Type
-下接
+上接
 Number of Contacts
 24P
 Pitch
@@ -3191,11 +3191,11 @@ FFC, FCB Thickness
 Height Above Board
 2mm
 Description
-锁定特性:翻盖式;触点类型:下接;触点数量:24P;间距:0.5mm;安装方式:卧贴;
+锁定特性:抽屉式;触点类型:上接;触点数量:24P;间距:0.5mm;安装类型:卧贴;
 Unique ID
 gge63
 3D Model Title
-FPC-SMD_24P-P0.50_AFC01-S24FCA-00
+FPC-SMD_AFC07-S24ECA-00
 
 *
 ]
@@ -3421,9 +3421,9 @@ C30
 FOOTPRINT
 C0603
 PARTTYPE
-CC0603KRX5R8BB475
+CL10B105KA8NNNC
 DESCRIPTION
-容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;
 Component Kind
 Standard
 Add into BOM
@@ -3431,11 +3431,11 @@ yes
 Convert to PCB
 yes
 Device
-CC0603KRX5R8BB475
+CL10B105KA8NNNC
 PCB Layer
 Default
 Symbol
-CC0603KRX5R8BB475
+CL10B105KA8NNNC
 Designator
 C30
 Reuse Block
@@ -3445,33 +3445,33 @@ Group ID
 Channel ID
 
 Manufacturer
-YAGEO(国巨)
+SAMSUNG(三星)
 Manufacturer Part
-CC0603KRX5R8BB475
+CL10B105KA8NNNC
 Supplier
 LCSC
 Supplier Part
-C326580
+C29936
 LCSC Part Name
-4.7uF ±10% 25V
+1uF ±10% 25V
 Supplier Footprint
 0603
 JLCPCB Part Class
 Extended Part
 Datasheet
-https://item.szlcsc.com/datasheet/CC0603KRX5R8BB475/306674.html
+https://item.szlcsc.com/datasheet/CL10B105KA8NNNC/30690.html
 Value
-4.7uF
+1uF
 Tolerance
 ±10%
 Voltage Rating
 25V
 Temperature Coefficient
-X5R
+X7R
 Description
-容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;
 Name
-4.7uF
+1uF
 Unique ID
 gge69
 3D Model Title
@@ -3641,9 +3641,9 @@ C29
 FOOTPRINT
 C0603
 PARTTYPE
-CL10A105KA8NNNC
+CL10B105KA8NNNC
 DESCRIPTION
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;
 Component Kind
 Standard
 Add into BOM
@@ -3651,11 +3651,11 @@ yes
 Convert to PCB
 yes
 Device
-CL10A105KA8NNNC
+CL10B105KA8NNNC
 PCB Layer
 Default
 Symbol
-CL10A105KA8NNNC
+CL10B105KA8NNNC
 Designator
 C29
 Name
@@ -3669,11 +3669,11 @@ Channel ID
 Manufacturer
 SAMSUNG(三星)
 Manufacturer Part
-CL10A105KA8NNNC
+CL10B105KA8NNNC
 Supplier
 LCSC
 Supplier Part
-C5673
+C29936
 LCSC Part Name
 1uF ±10% 25V
 Supplier Footprint
@@ -3681,7 +3681,7 @@ Supplier Footprint
 JLCPCB Part Class
 Extended Part
 Datasheet
-https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html
+https://item.szlcsc.com/datasheet/CL10B105KA8NNNC/30690.html
 Value
 1uF
 Tolerance
@@ -3689,9 +3689,9 @@ Tolerance
 Voltage Rating
 25V
 Temperature Coefficient
-X5R
+X7R
 Description
-容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;
 Unique ID
 gge116
 3D Model Title
@@ -4480,13 +4480,13 @@ SW2-3 TC-6601-5.0-260-8.3-3 Passive
 J_BAT-2 532610271_C177225-2 Passive 
 J_BAT-3 532610271_C177225-3 Passive 
 J_BAT-4 532610271_C177225-4 Passive 
-J_EPD-6 AFC01-S24FCA-00-6 Passive 
-J_EPD-7 AFC01-S24FCA-00-7 Passive 
-J_EPD-17 AFC01-S24FCA-00-17 Passive 
-J_EPD-25 AFC01-S24FCA-00-25 Passive 
-J_EPD-26 AFC01-S24FCA-00-26 Passive 
-D1-2 MBR0530-2 Passive 
-C29-2 CL10A105KA8NNNC-2 Input   
+J_EPD-6 AFC07-S24ECA-00-6 Passive 
+J_EPD-7 AFC07-S24ECA-00-7 Passive 
+J_EPD-17 AFC07-S24ECA-00-17 Passive 
+J_EPD-25 AFC07-S24ECA-00-25 Passive 
+J_EPD-26 AFC07-S24ECA-00-26 Passive 
+D1-1 MBR0530-1 Passive 
+C29-2 CL10B105KA8NNNC-2 Input   
 C31-2 CL10A105KA8NNNC-2 Input   
 C33-2 CL10A105KA8NNNC-2 Input   
 C34-2 CL10A105KA8NNNC-2 Input   
@@ -4577,8 +4577,8 @@ C12-1 CL10B104KB8NNNC-1 Passive
 C25-1 CL10A105KA8NNNC-1 Input   
 R2-1 0603WAF1002T5E-1 Input   
 R1-1 0603WAF1003T5E-1 Input   
-J_EPD-15 AFC01-S24FCA-00-15 Passive 
-J_EPD-16 AFC01-S24FCA-00-16 Passive 
+J_EPD-15 AFC07-S24ECA-00-15 Passive 
+J_EPD-16 AFC07-S24ECA-00-16 Passive 
 L4-1 MWI0603LD470KST-HF-1 Passive 
 C31-1 CL10A105KA8NNNC-1 Input   
 C32-1 CL10A105KA8NNNC-1 Input   
@@ -4616,17 +4616,17 @@ J_SWD-2 PZ254V-11-05P-2 Passive
 (
 EBUSY 
 U1-27 NRF52832-QFAA-R-P0.22 Passive 
-J_EPD-9 AFC01-S24FCA-00-9 Passive 
+J_EPD-9 AFC07-S24ECA-00-9 Passive 
 )
 (
 ERST 
 U1-28 NRF52832-QFAA-R-P0.23 Passive 
-J_EPD-10 AFC01-S24FCA-00-10 Passive 
+J_EPD-10 AFC07-S24ECA-00-10 Passive 
 )
 (
 EDC 
 U1-29 NRF52832-QFAA-R-P0.24 Passive 
-J_EPD-11 AFC01-S24FCA-00-11 Passive 
+J_EPD-11 AFC07-S24ECA-00-11 Passive 
 )
 (
 ANTP 
@@ -4654,17 +4654,17 @@ C9-1 CL10C220JB8NNNC-1 Passive
 (
 ECS 
 U1-37 NRF52832-QFAA-R-P0.25 Passive 
-J_EPD-12 AFC01-S24FCA-00-12 Passive 
+J_EPD-12 AFC07-S24ECA-00-12 Passive 
 )
 (
 ESCL 
 U1-38 NRF52832-QFAA-R-P0.26 Passive 
-J_EPD-13 AFC01-S24FCA-00-13 Passive 
+J_EPD-13 AFC07-S24ECA-00-13 Passive 
 )
 (
 ESDA 
 U1-39 NRF52832-QFAA-R-P0.27 Passive 
-J_EPD-14 AFC01-S24FCA-00-14 Passive 
+J_EPD-14 AFC07-S24ECA-00-14 Passive 
 )
 (
 FMISO 
@@ -4700,68 +4700,68 @@ C11-1 CL10C1R2CB8NNNC-1 Passive
 )
 (
 GDR 
-J_EPD-2 AFC01-S24FCA-00-2 Passive 
+J_EPD-2 AFC07-S24ECA-00-2 Passive 
 Q1-1 SI1304BDL-G Passive 
 R12-1 0603WAF1004T5E-1 Input   
 )
 (
 RESE 
-J_EPD-3 AFC01-S24FCA-00-3 Passive 
+J_EPD-3 AFC07-S24ECA-00-3 Passive 
 Q1-2 SI1304BDL-S Passive 
 R13-1 RC0603FR-072R2L-1 Input   
 )
 (
 VSH2 
-J_EPD-5 AFC01-S24FCA-00-5 Passive 
-C29-1 CL10A105KA8NNNC-1 Input   
+J_EPD-5 AFC07-S24ECA-00-5 Passive 
+C29-1 CL10B105KA8NNNC-1 Input   
 )
 (
 BS1 
-J_EPD-8 AFC01-S24FCA-00-8 Passive 
+J_EPD-8 AFC07-S24ECA-00-8 Passive 
 R11-1 0603WAF4701T5E-1 Input   
 )
 (
 VDD 
-J_EPD-18 AFC01-S24FCA-00-18 Passive 
+J_EPD-18 AFC07-S24ECA-00-18 Passive 
 C33-1 CL10A105KA8NNNC-1 Input   
 )
 (
 VSH1 
-J_EPD-20 AFC01-S24FCA-00-20 Passive 
+J_EPD-20 AFC07-S24ECA-00-20 Passive 
 C34-1 CL10A105KA8NNNC-1 Input   
 )
 (
 PREVGH 
-J_EPD-21 AFC01-S24FCA-00-21 Passive 
-D3-2 MBR0530-2 Passive 
+J_EPD-21 AFC07-S24ECA-00-21 Passive 
+D3-1 MBR0530-1 Passive 
 C35-1 CL10A105KA8NNNC-1 Input   
 )
 (
 VSL 
-J_EPD-22 AFC01-S24FCA-00-22 Passive 
+J_EPD-22 AFC07-S24ECA-00-22 Passive 
 C36-1 CL10A105KA8NNNC-1 Input   
 )
 (
 PREVGL 
-J_EPD-23 AFC01-S24FCA-00-23 Passive 
-D2-1 MBR0530-1 Passive 
+J_EPD-23 AFC07-S24ECA-00-23 Passive 
+D2-2 MBR0530-2 Passive 
 C37-1 CL10A105KA8NNNC-1 Input   
 )
 (
 VCOM 
-J_EPD-24 AFC01-S24FCA-00-24 Passive 
+J_EPD-24 AFC07-S24ECA-00-24 Passive 
 C38-1 CL10A105KA8NNNC-1 Input   
 )
 (
 EPX 
-D1-1 MBR0530-1 Passive 
-D2-2 MBR0530-2 Passive 
-C30-1 CC0603KRX5R8BB475-1 Passive 
+D1-2 MBR0530-2 Passive 
+D2-1 MBR0530-1 Passive 
+C30-1 CL10B105KA8NNNC-1 Passive 
 )
 (
 SW 
-D3-1 MBR0530-1 Passive 
-C30-2 CC0603KRX5R8BB475-2 Passive 
+D3-2 MBR0530-2 Passive 
+C30-2 CL10B105KA8NNNC-2 Passive 
 Q1-3 SI1304BDL-D Passive 
 L4-2 MWI0603LD470KST-HF-2 Passive 
 )
