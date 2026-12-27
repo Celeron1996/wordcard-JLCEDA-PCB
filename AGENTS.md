@@ -1,7 +1,7 @@
 # WordCard hardware repo rules
 
 - LCEDA Pro PCB defaults for all future projects: unit **mm**, resistors/capacitors/inductors **0603**, **2-layer** PCB.
-- **No via-in-pad (禁止盘中孔)**: never place a via inside or overlapping any component pad, including QFN exposed/thermal pads. Route out of the pad first, then place the via outside pad copper. Verify 0 via-pad copper overlaps before finishing. V1 current state: 63 vias, all outside pads (no via-in-pad); do not restore U1's removed thermal vias or any old in-pad vias.
+- **No via-in-pad (禁止盘中孔)**: never place a via inside or overlapping any component pad, including QFN exposed/thermal pads. Route out of the pad first, then place the via outside pad copper. Verify 0 via-pad copper overlaps before finishing. V1 current state: 68 vias, all outside pads (no via-in-pad); do not restore U1's removed thermal vias or any old in-pad vias.
 - Preserve user-refined silkscreen designator positions; all 64 designators stay visible (top 62 on layer 3, SW1/SW2 on layer 4).
 - Keep the live LCEDA project and repo `WordCard-Hardware-V1` in sync; verify DRC 0 on a fresh copy after changes.
 - Do not generate Gerber/CPL/BOM manufacturing files unless requested.
