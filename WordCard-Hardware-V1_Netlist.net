@@ -3565,78 +3565,6 @@ SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL
 ]
 [
 DESIGNATOR
-L4
-FOOTPRINT
-IND-SMD_L1.8-W1.3-1
-PARTTYPE
-MWI0603LD470KST-HF
-DESCRIPTION
-电感值:47uH;精度:±10%;精度:±10%;额定电流:100mA;直流电阻(DCR):12Ω;
-Component Kind
-Standard
-Add into BOM
-yes
-Convert to PCB
-yes
-Device
-MWI0603LD470KST-HF
-PCB Layer
-Default
-Symbol
-MWI0603LD470KST-HF
-Designator
-L4
-Name
-47uH
-Reuse Block
-
-Group ID
-
-Channel ID
-
-Manufacturer
-DDY(德立)/MYX(铭易轩)
-Manufacturer Part
-MWI0603LD470KST-HF
-Supplier
-LCSC
-Supplier Part
-C48946377
-LCSC Part Name
-电感值：47.0uH 精度：±10% Irms：100mA 直流电阻（DCR）：12.00Ω
-Supplier Footprint
-0603
-JLCPCB Part Class
-Extended Part
-Datasheet
-https://item.szlcsc.com/datasheet/MWI0603LD470KST-HF/51264918.html
-Value
-47uH
-Tolerance
-±10%
-Current Rating
-100mA
-DC Resistance(DCR)
-12Ω
-Q @ Frequency
-14@2.5MHz
-Frequency - Self Resonant
-5MHz
-Type
-绕线片式电感
-Application Grade
-消费级
-Description
-电感值:47uH;精度:±10%;精度:±10%;额定电流:100mA;直流电阻(DCR):12Ω;
-Unique ID
-gge115
-3D Model Title
-IND-SMD_L1.8-W1.3-1
-
-*
-]
-[
-DESIGNATOR
 C29
 FOOTPRINT
 C0603
@@ -4421,6 +4349,74 @@ R0603
 
 *
 ]
+[
+DESIGNATOR
+L4
+FOOTPRINT
+IND-SMD_L3.2-W2.5_BCL322520RT
+PARTTYPE
+BCL322520RT-470M-D
+DESCRIPTION
+电感值:47uH;精度:±20%;额定电流:780mA;饱和电流(Isat):800mA;类型:-;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+BCL322520RT-470M-D
+PCB Layer
+Default
+Symbol
+BCL322520RT-470M-D
+Designator
+L4
+Name
+47uH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+TDK
+Manufacturer Part
+BCL322520RT-470M-D
+Supplier
+LCSC
+Supplier Part
+C3223615
+LCSC Part Name
+47uH ±20% 800mA
+Supplier Footprint
+1210
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/BCL322520RT-470M-D/3786634.html
+Value
+47uH
+Tolerance
+±20%
+Current Rating
+780mA
+Current - Saturation(Isat)
+800mA
+DC Resistance(DCR)
+1.05Ω
+Type
+-
+Ratings
+AEC-Q200
+Description
+电感值:47uH;精度:±20%;额定电流:780mA;饱和电流(Isat):800mA;类型:-;
+Unique ID
+gge132
+
+*
+]
 (
 VBUS 
 C17-1 CL10A106KP8NNNC-1 Passive 
@@ -4579,9 +4575,9 @@ R2-1 0603WAF1002T5E-1 Input
 R1-1 0603WAF1003T5E-1 Input   
 J_EPD-10 AFC07-S24ECA-00-10 Passive 
 J_EPD-9 AFC07-S24ECA-00-9 Passive 
-L4-1 MWI0603LD470KST-HF-1 Passive 
 C31-1 CL10A105KA8NNNC-1 Input   
 C32-1 CL10A105KA8NNNC-1 Input   
+L4-1 BCL322520RT-470M-D-1 Passive 
 )
 (
 KEYR 
@@ -4763,5 +4759,5 @@ SW
 D3-2 MBR0530-2 Passive 
 C30-2 CL10B105KA8NNNC-2 Passive 
 Q1-3 SI1304BDL-D Passive 
-L4-2 MWI0603LD470KST-HF-2 Passive 
+L4-2 BCL322520RT-470M-D-2 Passive 
 )
